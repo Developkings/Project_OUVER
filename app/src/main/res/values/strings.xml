@@ -1,0 +1,1276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ouver</string>
+
+    <!-- Captions screen -->
+    <string name="captions_title">Live captions</string>
+    <string name="language_label">Language</string>
+    <string name="language_choose">Choose language: %1$s</string>
+    <string name="language_en_us">English</string>
+    <string name="language_pt">Portuguese (Brazil)</string>
+    <string name="language_fr">French</string>
+    <string name="language_de">German</string>
+    <string name="language_it">Italian</string>
+    <string name="language_nl">Dutch</string>
+
+    <string name="model_not_installed">The speech model for this language is not downloaded yet (%1$d MB).</string>
+    <string name="model_installed">The speech model is ready.</string>
+    <string name="model_downloading">Downloading the speech model: %1$d%%</string>
+    <string name="model_download">Download model</string>
+    <string name="model_download_again">Try again</string>
+
+    <string name="captions_start">Start captions</string>
+    <string name="captions_stop">Stop captions</string>
+    <string name="captions_listening">Listening…</string>
+    <string name="captions_empty">Captions appear here when someone speaks.</string>
+    <string name="captions_loading_model">Loading the speech model…</string>
+
+    <!-- Splash. The brand line is a name and stays in English in every language. -->
+    <string name="splash_brand" translatable="false">DEVELOPKINGS AWESOME</string>
+
+    <!-- Navigation -->
+    <string name="nav_captions">Captions</string>
+    <string name="nav_dictionary">Dictionary</string>
+    <string name="nav_trainer">Trainer</string>
+    <string name="nav_devices">Devices</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_back">Back</string>
+    <!-- Screen-reader name of the bar at the top of a bottom sheet. -->
+    <string name="sheet_handle">Drag down to close</string>
+    <string name="coming_later">This part of Ouver arrives in a later version.</string>
+
+    <!-- Captions screen, design system version -->
+    <string name="captions_state_listening">Listening</string>
+    <string name="captions_state_starting">Starting</string>
+    <string name="captions_state_ready">Ready</string>
+    <string name="captions_state_paused">Paused</string>
+    <string name="captions_sub_listening">Captions keep running with the screen off</string>
+    <string name="captions_sub_ready">Tap Start to show captions</string>
+    <string name="captions_sub_no_model">Download the speech model to start</string>
+    <string name="captions_state_not_ready">Not ready</string>
+    <string name="captions_state_downloading">Downloading</string>
+    <string name="captions_sub_downloading">Captions can start when the download ends</string>
+    <string name="captions_state_stopped">Stopped</string>
+    <string name="captions_sub_error">See the message below</string>
+    <string name="captions_action_start">Start</string>
+    <string name="captions_action_pause">Pause</string>
+    <string name="captions_action_warning">Warning</string>
+    <string name="captions_action_speak">Speak</string>
+    <string name="captions_live_tag">now</string>
+    <string name="source_phone_mic">Phone microphone</string>
+    <string name="device_display">Ouver display</string>
+    <string name="device_not_connected">Not connected</string>
+    <string name="captions_history">History</string>
+    <string name="speak_placeholder">Type to speak…</string>
+    <string name="speak_warning_standard">I’m deaf. Please face me and speak slowly.</string>
+    <string name="speak_quote">“%1$s”</string>
+    <string name="speak_loading">Loading words…</string>
+    <string name="speak_language">Speaking language: %1$s</string>
+    <string name="speak_lang_english">English</string>
+    <string name="speak_lang_portuguese">Portuguese</string>
+    <string name="speak_lang_german">German</string>
+    <string name="speak_lang_french">French</string>
+    <string name="speak_lang_italian">Italian</string>
+    <string name="speak_lang_spanish">Spanish</string>
+    <string name="speak_warning_title">Warning message</string>
+    <string name="speak_warning_edit">Edit warning message</string>
+    <string name="speak_warning_kept">Kept on this phone only</string>
+    <string name="speak_warning_sheet_sub">Said with one tap, in the voice language</string>
+    <string name="speak_close">Close</string>
+    <string name="speak_warning_count">%1$d / %2$d</string>
+    <string name="speak_warning_use_standard">Use the standard message</string>
+    <string name="speak_cancel">Cancel</string>
+    <string name="speak_save">Save</string>
+    <string name="speak_recent">Recent</string>
+    <string name="speak_recent_hint">Tap to say again</string>
+    <string name="speak_recent_empty">Phrases you say show here until the app closes.</string>
+    <string name="speak_say_again">Say again: %1$s</string>
+    <string name="speak_no_voice_title">No offline %1$s voice</string>
+    <string name="speak_no_voice_body">This phone has no %1$s voice to speak with. Add one in Android settings, under Text-to-speech.</string>
+    <string name="speak_no_engine_title">No text-to-speech engine</string>
+    <string name="speak_no_engine_body">This phone has no working text-to-speech engine. Install or turn one on in Android settings, under Text-to-speech.</string>
+    <string name="speak_open_settings">Open settings</string>
+    <string name="speak_problem_failed">The phone could not say it. Your text is kept, so try again.</string>
+    <string name="speak_problem_no_voice">There is no offline voice to speak with. Open the Speak page to add one. Your text is kept.</string>
+    <string name="speak_problem_warning">The warning message was not saved. It must hold some text and no more than 200 characters.</string>
+    <string name="speak_problem_word">The new word could not be saved. It is offered until the app closes.</string>
+    <string name="speak_problem_list">The word list for this language could not be read. Spell words with the # key instead.</string>
+    <string name="speak_dismiss">Dismiss</string>
+    <string name="model_title">Speech model</string>
+    <string name="model_size_mb">%1$d MB</string>
+
+    <!-- Install errors -->
+    <string name="install_error_network">The download failed. Check the internet connection and try again.</string>
+    <string name="install_error_no_space">There is not enough free storage for this model. Free some space and try again.</string>
+    <string name="install_error_storage">The model could not be saved on this device. Try again.</string>
+    <string name="install_error_size">The downloaded file has the wrong size, so it was deleted. Try again later.</string>
+    <string name="install_error_hash">The downloaded file failed its safety check, so it was deleted. Try again later.</string>
+    <string name="install_error_unsafe">The downloaded file tried to write outside its folder, so it was deleted.</string>
+    <string name="install_error_bad_archive">The downloaded file is damaged, so it was deleted. Try again.</string>
+
+    <!-- Caption errors -->
+    <string name="error_mic_permission">Ouver needs the microphone to show captions. Allow it in the app\'s permissions.</string>
+    <string name="error_mic_unavailable">The microphone is not available. Another app may be using it.</string>
+    <string name="error_model_missing">Download the speech model for this language first.</string>
+    <string name="error_engine">Speech recognition stopped because of an error. Start it again.</string>
+    <string name="error_service_start">Captions could not start. Open Ouver and try again.</string>
+
+    <!-- Foreground service notification -->
+    <string name="notification_channel_captions">Live captions</string>
+    <string name="notification_channel_captions_description">Shown while Ouver listens for speech.</string>
+    <string name="notification_listening_title">Ouver is listening</string>
+    <string name="notification_listening_text">Captions keep running with the screen off.</string>
+    <string name="notification_stop">Stop</string>
+
+    <!-- Devices screen -->
+    <string name="devices_title">Devices</string>
+    <string name="devices_add">Add a device</string>
+    <string name="devices_none_title">No Ouver display yet</string>
+    <string name="devices_none_sub">Captions show on this phone</string>
+    <string name="devices_none_preview">Your display will show captions here</string>
+    <string name="device_connected">Connected</string>
+    <string name="device_connecting">Connecting…</string>
+    <string name="device_reconnecting">Reconnecting…</string>
+    <string name="device_reconnecting_sub">Out of range? Bring it closer</string>
+    <string name="device_ready_sub">Ready for captions</string>
+    <string name="device_needs_update">Needs an update</string>
+    <string name="device_needs_update_sub">Its software does not match this version of Ouver</string>
+    <string name="device_not_ouver">Not an Ouver display</string>
+    <string name="device_not_ouver_sub">It did not answer like one. Try again or forget it.</string>
+    <string name="device_connect">Connect</string>
+    <string name="device_disconnect">Disconnect</string>
+    <string name="device_forget">Forget this device</string>
+    <string name="device_forget_short">Forget</string>
+    <string name="device_try_again">Try again</string>
+    <string name="device_more">More options</string>
+    <string name="device_battery">Battery %1$d%%</string>
+    <string name="device_lines">%1$d lines</string>
+    <string name="device_test_text">Show test text</string>
+    <string name="device_test_label">Ouver</string>
+    <string name="device_test_line1">Hello from Ouver</string>
+    <string name="device_test_line2">Olá · Grüß · Ça va</string>
+    <string name="device_test_sent">Sent. Check the display.</string>
+    <string name="device_test_failed">The display did not get it. Try again when it is connected.</string>
+    <string name="device_forgotten">Forgotten on this phone. To remove it from Android too, open Bluetooth settings.</string>
+    <string name="device_keyboard_t9">Bla keyboard T9</string>
+    <string name="device_keyboard_cardkb">Bla keyboard CardKB</string>
+    <string name="device_monocle">USB monocle</string>
+    <string name="device_not_paired">Not paired</string>
+    <string name="device_pair">Pair</string>
+    <string name="devices_smartband">Smartband mode</string>
+    <string name="devices_smartband_sub">Captions on your band or watch</string>
+    <string name="devices_microphone">Microphone</string>
+    <string name="devices_microphone_sub">Where Ouver listens from</string>
+    <string name="devices_mic_phone">Phone</string>
+    <string name="devices_mic_device">Ouver device</string>
+    <string name="devices_permission_text">Nearby devices is not allowed. Ouver needs it to find and talk to your display. Nothing else uses it.</string>
+    <string name="devices_permission_open">Open app settings</string>
+    <string name="devices_bluetooth_off">Bluetooth is off. Turn it on to reach your display.</string>
+    <string name="devices_bluetooth_on">Turn on Bluetooth</string>
+
+    <!-- Add a device -->
+    <string name="add_title">Add a device</string>
+    <string name="add_intro">Turn the device on and keep it near this phone.</string>
+    <string name="add_searching">Searching nearby…</string>
+    <string name="add_search_done">Search finished</string>
+    <string name="add_found">%1$d found</string>
+    <string name="add_search_again">Search again</string>
+    <string name="add_hint">Not in the list? Hold its button for 3 seconds. That also unpairs it from another phone.</string>
+    <string name="add_signal_close">Close by</string>
+    <string name="add_signal_in_range">In range</string>
+    <string name="add_signal_far">Far away</string>
+    <string name="add_cancel">Cancel</string>
+    <string name="add_close">Close</string>
+    <string name="add_pairing_title">Pairing with Ouver display</string>
+    <string name="add_pairing_text">Android will ask for a code. Type the 6 digits shown on the display.</string>
+    <string name="add_step_found">Found</string>
+    <string name="add_step_code">Waiting for the code</string>
+    <string name="add_step_connect">Connect display</string>
+    <string name="add_problem_search">Searching failed. Check that Bluetooth is on and Nearby devices is allowed.</string>
+    <string name="add_problem_refused">Pairing did not finish. Check the code and try again.</string>
+    <string name="add_problem_timed_out">Pairing took too long. Hold the display\'s button for 3 seconds and try again.</string>
+    <string name="add_problem_not_reached">Paired, but the display did not answer yet. Ouver keeps trying in the background.</string>
+
+    <!-- Device service notification -->
+    <string name="notification_channel_devices">Ouver display</string>
+    <string name="notification_channel_devices_description">Shown while Ouver keeps your display connected.</string>
+    <string name="notification_device_title">Ouver display</string>
+    <string name="notification_device_text">Keeping your display connected.</string>
+
+    <!-- Smartband mode: captions as phone notifications -->
+    <string name="smartband_channel">Captions for your band</string>
+    <string name="smartband_channel_description">Each finished sentence, so a paired smartband or watch can show it.</string>
+    <string name="smartband_title">Ouver caption</string>
+    <string name="smartband_public_title">New caption</string>
+
+    <string name="smartband_needs_permission">Smartband mode needs Ouver to show notifications. Allow it in the app\'s permissions.</string>
+
+    <!-- Notification relay -->
+    <string name="relay_service_label">Ouver notification relay</string>
+    <string name="relay_title">Notifications from apps</string>
+    <string name="relay_screen_title">Notifications</string>
+    <string name="relay_summary_off_none">Off · no apps chosen</string>
+    <string name="relay_summary_off">Off</string>
+    <string name="relay_summary_on_none">On · no apps chosen</string>
+    <plurals name="relay_summary_on">
+        <item quantity="one">On · %1$d app</item>
+        <item quantity="other">On · %1$d apps</item>
+    </plurals>
+    <string name="relay_show">Show on your display</string>
+    <string name="relay_off_by_default">Off by default</string>
+    <string name="relay_access">Notification access</string>
+    <string name="relay_access_allowed">Allowed in Android</string>
+    <string name="relay_step_title">One more step</string>
+    <string name="relay_step_text">Android must allow Ouver to read notifications. It asks once, on its own settings page. Ouver then reads only the apps you switch on.</string>
+    <string name="relay_allow_access">Allow notification access</string>
+    <string name="relay_restricted_hint">If Android says the setting is restricted, open Ouver\'s app info, tap the ⋮ menu, choose Allow restricted settings, then try again.</string>
+    <string name="relay_privacy">Never logged. A notification shows only on your connected display, then it is gone. Nothing is kept on this phone or sent anywhere.</string>
+    <string name="relay_apps">Apps</string>
+    <string name="relay_apps_count">%1$d of %2$d on</string>
+    <string name="relay_apps_loading">Reading the apps on this phone…</string>
+
+    <!-- Call me mode -->
+    <string name="call_me_chip_off">Call me</string>
+    <string name="captions_state_info">Status details</string>
+    <string name="call_me_chip_on">Call me %1$s</string>
+    <string name="call_me_state_waiting">Waiting</string>
+    <string name="call_me_state_for">For “%1$s”</string>
+    <string name="call_me_heard">Your name was heard</string>
+    <string name="call_me_waiting_title">Waiting for your name</string>
+    <string name="call_me_waiting_text">Nothing shows until someone says your name. Then captions start from that sentence.</string>
+    <string name="call_me_title">Call me mode</string>
+    <string name="call_me_explain">Captions stay hidden until someone says your name. After 1 minute of quiet, Ouver waits for your name again.</string>
+    <string name="call_me_name_label">Your name</string>
+    <string name="call_me_name_placeholder">Your name</string>
+    <string name="call_me_others_label">Additional nicknames</string>
+    <string name="call_me_others_placeholder">Nicknames, separated by commas</string>
+    <string name="call_me_hint">Write names as they sound. A rare name may not be recognised; add a nickname too.</string>
+    <string name="call_me_turn_off">Turn off</string>
+    <string name="call_me_turn_on">Turn on</string>
+
+    <!-- Caption history -->
+    <string name="history_title">Caption history</string>
+    <string name="history_search">Search captions</string>
+    <string name="history_search_clear">Clear search</string>
+    <string name="history_clear">Clear history</string>
+    <string name="history_today">Today</string>
+    <string name="history_yesterday">Yesterday</string>
+    <string name="history_span">%1$s to %2$s</string>
+    <plurals name="history_minutes">
+        <item quantity="one">%1$d min</item>
+        <item quantity="other">%1$d min</item>
+    </plurals>
+    <string name="history_empty_title">No captions yet</string>
+    <string name="history_empty_text">Finished sentences are kept here for 7 days, on this phone only.</string>
+    <string name="history_no_match_title">Nothing found</string>
+    <string name="history_no_match_text">No caption in the last 7 days has these words.</string>
+    <string name="history_clear_title">Clear all captions?</string>
+    <string name="history_clear_text">This deletes %1$s from %2$s, from this phone. It can’t be undone.</string>
+    <plurals name="history_conversations">
+        <item quantity="one">%1$d conversation</item>
+        <item quantity="other">%1$d conversations</item>
+    </plurals>
+    <plurals name="history_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <string name="history_clear_cancel">Cancel</string>
+    <string name="history_clear_confirm">Clear</string>
+    <string name="history_clear_failed">The history could not be cleared. Try again.</string>
+    <string name="history_write_failed">A caption could not be saved to the history. Free some storage space.</string>
+    <string name="history_reset">The caption history was damaged or from an older version, so it was started again.</string>
+
+    <!-- USB monocle -->
+    <string name="monocle_unplugged">Not plugged in</string>
+    <string name="monocle_unplugged_sub">Connect it with a USB cable</string>
+    <string name="monocle_plugged">Plugged in</string>
+    <string name="monocle_plugged_sub">Tap Connect, then allow USB access</string>
+    <string name="monocle_connected_sub">Shows the latest caption</string>
+
+    <!-- M04c: voice identification -->
+    <string name="voice_speaker_letter">Speaker %1$s</string>
+    <!-- M04d: the wearer's own lines, when they are shown and speakers are marked. -->
+    <string name="voice_you">You</string>
+    <!-- M04d: before a caption on the Ouver display and the USB monocle; %1$s is a name, "You" or "Speaker A". Keep the separator and its space. -->
+    <string name="output_speaker_prefix">"%1$s: "</string>
+    <string name="voices_title">Voices</string>
+    <string name="devices_voices_sub">Who is speaking, and leaving out your own speech</string>
+    <string name="voices_privacy">Voice samples stay on this phone</string>
+    <string name="voices_model_title">Voice recognition</string>
+    <string name="voices_model_missing">Not downloaded · %1$d MB</string>
+    <string name="voices_model_downloading">Downloading: %1$d%%</string>
+    <string name="voices_model_text">Tells voices apart, so captions can show who is speaking and leave out your own speech. It works offline once downloaded.</string>
+    <string name="voices_model_download">Download %1$d MB</string>
+    <string name="voices_on_captions">On the captions screen</string>
+    <string name="voices_hide_me">Hide my own speech</string>
+    <string name="voices_hide_me_sub">Your sentences are not captioned</string>
+    <string name="voices_hide_me_needs">Needs your voice recorded</string>
+    <string name="voices_changes">Mark who is speaking</string>
+    <string name="voices_changes_sub">A colour for each voice</string>
+    <string name="voices_changes_needs">Needs voice recognition downloaded</string>
+    <string name="voices_names">Show known names</string>
+    <string name="voices_names_sub">Before their captions</string>
+    <string name="voices_names_needs">Needs a person added</string>
+    <string name="voices_your_voice">Your voice</string>
+    <string name="voices_your_voice_none">Not recorded yet</string>
+    <string name="voices_recorded_on">Recorded %1$s</string>
+    <string name="voices_record">Record</string>
+    <string name="voices_record_again">Record again</string>
+    <string name="voices_delete_mine">Delete your voice</string>
+    <string name="voices_known">Known voices</string>
+    <string name="voices_known_hint">Name shown before their captions</string>
+    <string name="voices_known_none">Nobody added yet.</string>
+    <string name="voices_add_person">Add a person</string>
+    <string name="voices_others_letters">Anyone else shows as Speaker A, B, C</string>
+    <string name="voices_added_on">Added %1$s</string>
+    <string name="voices_rename_who">Rename %1$s</string>
+    <string name="voices_delete_who">Delete %1$s</string>
+    <string name="voices_recording_row">Recording, %1$d of %2$d</string>
+    <string name="voices_recording_title">Recording %1$s</string>
+    <string name="voices_sentence_of">Sentence %1$d of %2$d</string>
+    <string name="voices_recording_sentence_of">Recording %1$s, sentence %2$d of %3$d</string>
+    <string name="voices_captions_paused">Captions are paused</string>
+    <string name="voices_too_short">That was too short. Read the whole sentence again, at a normal pace.</string>
+    <string name="voices_you_read">Read aloud</string>
+    <string name="voices_reads_aloud">%1$s reads aloud</string>
+    <string name="voices_listening">Listening</string>
+    <string name="voices_starting">Starting…</string>
+    <string name="voices_hold_me">Hold the phone as you normally do. The next sentence comes when this one ends.</string>
+    <string name="voices_hold_near">Hold the phone near %1$s. The next sentence comes when this one ends.</string>
+    <string name="voices_cancel">Cancel</string>
+    <string name="voices_you">You</string>
+    <string name="voices_saved_me">Your voice is saved</string>
+    <string name="voices_saved_me_text">With Hide my own speech on, your own sentences are left out of the captions.</string>
+    <string name="voices_saved_title">%1$s’s voice is saved</string>
+    <string name="voices_saved_text">From now on their captions show their name, in their colour.</string>
+    <string name="voices_saved_sample">See you at the station at seven.</string>
+    <string name="voices_done">Done</string>
+    <string name="voices_failed">Nothing was saved: recording stopped before all four sentences were heard. Try again.</string>
+    <string name="voices_their_name">Their name</string>
+    <string name="voices_name_hint">Name</string>
+    <string name="voices_this_person">this person</string>
+    <string name="voices_consent_title">Please read this with %1$s</string>
+    <string name="voices_consent_stored">A short sample of their voice is stored: four spoken sentences.</string>
+    <string name="voices_consent_local">It stays on this phone. Nothing is sent anywhere.</string>
+    <string name="voices_consent_delete">It can be deleted at any time, on the Voices page.</string>
+    <string name="voices_consent_agree">They agree, start recording</string>
+    <string name="voices_consent_not_now">Not now</string>
+    <string name="voices_rename">Rename</string>
+    <string name="voices_name">Name</string>
+    <string name="voices_save">Save</string>
+    <string name="voices_delete_title">Delete %1$s’s voice?</string>
+    <string name="voices_delete_mine_title">Delete your voice?</string>
+    <string name="voices_delete_text">The voice sample is erased from this phone. This cannot be undone. Captions already saved keep the name.</string>
+    <string name="voices_keep">Keep</string>
+    <string name="voices_delete">Delete</string>
+    <string name="voices_colour">Caption colour</string>
+    <string name="voices_colour_n">Colour %1$d</string>
+    <string name="voices_saved_failed">The change could not be saved. Try again.</string>
+    <string name="voices_need_language_model">Download a speech model on the captions screen first.</string>
+    <!-- M08: sound dictionary. -->
+    <string name="dictionary_title">Dictionary</string>
+    <string name="dictionary_teach">Teach</string>
+    <string name="dictionary_teach_title">Teach a word</string>
+    <plurals name="dictionary_search_count">
+        <item quantity="one">Search %1$d word</item>
+        <item quantity="other">Search %1$d words</item>
+    </plurals>
+    <string name="dictionary_empty_title">No words yet</string>
+    <string name="dictionary_empty_text">Teach Ouver a word or a short phrase the way you say it. It then shows the word, and can speak it for you.</string>
+    <string name="dictionary_no_results">No word matches your search.</string>
+    <plurals name="dictionary_word_count">
+        <item quantity="one">%1$d word</item>
+        <item quantity="other">%1$d words</item>
+    </plurals>
+    <string name="dictionary_test_short">Test words</string>
+    <string name="dictionary_pane_title">Choose a word</string>
+    <string name="dictionary_pane_text">Tap a word to hear it or correct it, or teach a new one.</string>
+    <string name="dictionary_close">Close</string>
+    <string name="dictionary_test_title">Test your words</string>
+    <string name="dictionary_test_text">Say one, see what Ouver hears</string>
+    <plurals name="dictionary_takes">
+        <item quantity="one">%1$d take</item>
+        <item quantity="other">%1$d takes</item>
+    </plurals>
+    <string name="dictionary_entry_state">%1$s · %2$s</string>
+    <string name="dictionary_often_unsure">Often unsure</string>
+    <string name="dictionary_play">Play %1$s</string>
+    <string name="dictionary_word">Word or phrase</string>
+    <string name="dictionary_word_hint">For example: Coffee, please</string>
+    <string name="dictionary_take_of">Take %1$d of %2$d</string>
+    <string name="dictionary_take_hint">At least 3, the way you usually say it</string>
+    <string name="dictionary_record">Record</string>
+    <string name="dictionary_stop">Stop recording</string>
+    <string name="dictionary_tap_to_record">Tap to record</string>
+    <string name="dictionary_tap_to_stop">Tap to stop</string>
+    <string name="dictionary_recording">Recording</string>
+    <string name="dictionary_take">Take %1$d</string>
+    <string name="dictionary_seconds">%1$s s</string>
+    <string name="dictionary_take_short">%1$s s · short</string>
+    <string name="dictionary_take_differs">%1$s s · differs</string>
+    <string name="dictionary_play_take">Play take %1$d</string>
+    <string name="dictionary_record_take_again">Record take %1$d again</string>
+    <string name="dictionary_remove_take">Remove take %1$d</string>
+    <string name="dictionary_add_take">Add a take</string>
+    <string name="dictionary_add_take_text">Optional, up to 5</string>
+    <string name="dictionary_takes">Takes</string>
+    <string name="dictionary_takes_note">A word keeps at least 3 takes. With 4 or 5, each take can also be removed.</string>
+    <string name="dictionary_start_again">Start again</string>
+    <string name="dictionary_save_word">Save word</string>
+    <string name="dictionary_save">Save</string>
+    <string name="dictionary_record_all">Record all</string>
+    <string name="dictionary_delete_word">Delete word</string>
+    <string name="dictionary_delete_title">Delete “%1$s”?</string>
+    <plurals name="dictionary_delete_text">
+        <item quantity="one">Its recording is deleted from this phone too. This can’t be undone.</item>
+        <item quantity="other">Its %1$d recordings are deleted from this phone too. This can’t be undone.</item>
+    </plurals>
+    <string name="dictionary_cancel">Cancel</string>
+    <string name="dictionary_delete">Delete</string>
+    <string name="dictionary_delete_failed">The word could not be deleted. Try again.</string>
+    <string name="dictionary_unsure_title">Often unsure</string>
+    <string name="dictionary_unsure_odd">Take %1$d sounds different from the others. Record it again, or add a take.</string>
+    <string name="dictionary_unsure_close">It sounds close to another word. Add a take, or record them all again.</string>
+    <string name="dictionary_short_title">Too short to know it’s you</string>
+    <string name="dictionary_short_text">Ouver reacts only to your voice, and needs about one second of it. Say it a little longer, or teach a short phrase such as “Water, please”.</string>
+    <string name="dictionary_problem_too_short">That take was too short. Say the whole word.</string>
+    <string name="dictionary_problem_too_long">That take was too long. A word or a short phrase fits in 5 seconds.</string>
+    <string name="dictionary_problem_silent">Nothing was heard. Hold the phone closer and try again.</string>
+    <string name="dictionary_problem_mic">The microphone could not be used. Try again.</string>
+    <string name="dictionary_problem_duplicate">This word is already in your dictionary in this language.</string>
+    <string name="dictionary_problem_save">The word could not be saved. Nothing was changed. Try again.</string>
+    <string name="dictionary_problem_gone">This word was deleted meanwhile.</string>
+    <string name="dictionary_listening">Listening</string>
+    <string name="dictionary_listening_you">Only to your voice</string>
+    <string name="dictionary_listening_all">To every voice</string>
+    <string name="dictionary_paused">Paused</string>
+    <string name="dictionary_paused_text">Tap to listen</string>
+    <string name="dictionary_listen">Listen</string>
+    <string name="dictionary_pause">Pause</string>
+    <string name="dictionary_matched">Matched</string>
+    <string name="dictionary_from_dictionary">From your dictionary, %1$d%% sure</string>
+    <plurals name="dictionary_speaking_in">
+        <item quantity="one">Speaking in %1$d second</item>
+        <item quantity="other">Speaking in %1$d seconds</item>
+    </plurals>
+    <string name="dictionary_speak_it">Speak it for you?</string>
+    <string name="dictionary_speak_now">Speak now</string>
+    <string name="dictionary_speak">Speak</string>
+    <string name="dictionary_not_now">Not now</string>
+    <string name="dictionary_last_tries">Last tries</string>
+    <string name="dictionary_no_tries">Say a word you taught. What Ouver hears shows here.</string>
+    <string name="dictionary_try_unsure">Not sure</string>
+    <string name="dictionary_try_unsure_tip">%1$s · speak slower</string>
+    <string name="dictionary_try_sure">%1$s · %2$d%%</string>
+    <string name="dictionary_speak_the_word">Speak the word</string>
+    <string name="dictionary_after_pause">After a pause</string>
+    <string name="dictionary_confirm_first">Confirm first</string>
+    <string name="dictionary_with_captions">Use while captions run</string>
+    <string name="dictionary_with_captions_text">Matched words show on the Captions screen</string>
+    <string name="dictionary_captions_listening">Your dictionary is listening</string>
+    <string name="dictionary_line_label">You, from your dictionary</string>
+    <string name="dictionary_need_model">Download a speech model on the captions screen first.</string>
+    <string-array name="voice_prompts">
+        <item>Please remember to close the window before you leave the house.</item>
+        <item>The bus to the city centre leaves every twenty minutes from the corner.</item>
+        <item>We could have lunch together on Saturday if the weather stays nice.</item>
+        <item>My brother bought a small wooden table for his new kitchen last week.</item>
+        <item>If you are going to the shop, could you bring some bread and milk?</item>
+        <item>The library opens at nine in the morning and closes late on Thursdays.</item>
+    </string-array>
+
+    <!-- Speech trainer (M09a). The words to say come from the exercise sets (M09b, M09c). -->
+    <string name="trainer_title">Trainer</string>
+    <string name="trainer_aid">A practice aid</string>
+    <string name="trainer_lang_en">English</string>
+    <string name="trainer_lang_pt">Portuguese</string>
+    <string name="trainer_say">Say “%1$s”</string>
+    <string name="trainer_drawing">Drawing of the mouth for “%1$s”</string>
+    <string name="trainer_open_map">Sounds reached</string>
+    <string name="trainer_meter_voice">Voice</string>
+    <string name="trainer_meter_hiss">Hiss</string>
+    <string name="trainer_meter_loud">Loud</string>
+    <string name="trainer_meter_length">Length</string>
+    <string name="trainer_on">On</string>
+    <string name="trainer_off">Off</string>
+    <string name="trainer_hiss_none">None</string>
+    <string name="trainer_hiss_s">Like s</string>
+    <string name="trainer_hiss_sh">Like sh</string>
+    <string name="trainer_loud_quiet">Quiet</string>
+    <string name="trainer_loud_good">Good</string>
+    <string name="trainer_seconds">%1$s s</string>
+    <string name="trainer_vowel_closed">closed</string>
+    <string name="trainer_vowel_open">open</string>
+    <string name="trainer_vowel_area">Your vowel map. The dashed ring is the target; the amber dot is your voice now.</string>
+    <string name="trainer_vowels_unchecked">Vowels are checked once you record your own.</string>
+    <string name="trainer_record_vowels">Record your vowels</string>
+    <string name="trainer_listening">Listening</string>
+    <string name="trainer_measuring">Measuring…</string>
+    <string name="trainer_captions_paused">Captions are paused</string>
+    <string name="trainer_vibrate">Vibrate</string>
+    <string name="trainer_vibrate_description">Vibrate when the voice turns on</string>
+    <string name="trainer_result_match">You made it!</string>
+    <string name="trainer_result_found">New sound found!</string>
+    <string name="trainer_result_miss">Not this time</string>
+    <string name="trainer_result_made">You made “%1$s”.</string>
+    <string name="trainer_practise_sound">Practise “%1$s”</string>
+    <string name="trainer_again_sound">Try “%1$s” again</string>
+    <string name="trainer_next">Next</string>
+    <string name="trainer_try_again">Try again</string>
+    <string name="trainer_measured_match">The sound came out as aimed.</string>
+    <string name="trainer_measured_not_heard">Ouver heard nothing clear. Try again a little louder.</string>
+    <string name="trainer_measured_no_onset">The vowel came without a sound before it.</string>
+    <string name="trainer_measured_voice_with_pop">Your voice started with the pop.</string>
+    <string name="trainer_measured_voice_after_puff">Your voice came in after a puff of air.</string>
+    <string name="trainer_measured_voice_before_pop">Your voice started before the pop.</string>
+    <string name="trainer_measured_voice_unclear">Ouver couldn’t tell whether your voice was on.</string>
+    <string name="trainer_measured_hiss_high">The hiss was high, like s.</string>
+    <string name="trainer_measured_hiss_low">The hiss was low, like sh.</string>
+    <string name="trainer_measured_hiss_voiced">Your voice was on during the hiss.</string>
+    <string name="trainer_measured_hiss_voiceless">The hiss came without your voice.</string>
+    <string name="trainer_measured_hum">Ouver heard a hum before the vowel, as in m or n.</string>
+    <string name="trainer_measured_vowel_other">The vowel sounded like your “%1$s”.</string>
+    <string name="trainer_measured_vowel_unclear">The vowel was far from all of your vowels.</string>
+    <string name="trainer_not_scored">Not scored</string>
+    <string name="trainer_not_scored_body">Ouver can’t tell this sound from others by listening. Follow the drawing, use a mirror, and tap Practised when you’re done.</string>
+    <string name="trainer_skip">Skip</string>
+    <string name="trainer_practised">Practised</string>
+    <string name="trainer_mic_busy_title">Microphone in use</string>
+    <string name="trainer_mic_busy_body">Another app is using it, maybe a call. Practice starts when it’s free.</string>
+    <string name="trainer_mic_denied_title">No microphone access</string>
+    <string name="trainer_mic_denied_body">The trainer needs to hear you. Nothing is recorded or kept.</string>
+    <string name="trainer_allow_mic">Allow microphone</string>
+    <string name="trainer_no_set_title">No exercises yet</string>
+    <string name="trainer_no_set_body">This version has no exercises in this language yet. You can still record your vowels.</string>
+    <string name="trainer_all_done">Every sound here is reached. Pick one on the map to practise it again.</string>
+    <string name="trainer_vowels_title">Your vowels</string>
+    <string name="trainer_vowels_intro">Say each vowel for about a second, then the two words. Ouver learns where your own sounds sit, so it can check them.</string>
+    <string name="trainer_step_done">Done</string>
+    <string name="trainer_step_now">Now</string>
+    <string name="trainer_step_next">Next</string>
+    <string name="trainer_step_missing">Missing</string>
+    <string name="trainer_hold">Hold “%1$s”…</string>
+    <string name="trainer_say_word">Say “%1$s”</string>
+    <string name="trainer_record">Record</string>
+    <string name="trainer_cal_missed">Ouver didn’t catch that. Say it again, a little longer.</string>
+    <string name="trainer_cal_missing_title">Still to record: %1$s</string>
+    <string name="trainer_cal_missing_body">Sounds are checked only when all of them are recorded.</string>
+    <string name="trainer_cal_alike_title">%1$s and %2$s sounded alike</string>
+    <string name="trainer_cal_alike_body">Ouver couldn’t tell them apart. Record them again, keeping them clearly different.</string>
+    <string name="trainer_record_sound">Record %1$s</string>
+    <string name="trainer_later">Later</string>
+    <string name="trainer_save">Save</string>
+    <string name="trainer_word_s_en">sea</string>
+    <string name="trainer_word_sh_en">she</string>
+    <string name="trainer_word_s_pt">si</string>
+    <string name="trainer_word_sh_pt">chi</string>
+    <string name="trainer_map_title">Sounds reached</string>
+    <string name="trainer_map_count">%1$d of %2$d sounds</string>
+    <string name="trainer_map_found">%1$d found by chance</string>
+    <!-- M09d: comparing takes (Compare) and practice words (My words). -->
+    <string name="trainer_compare">Compare</string>
+    <string name="trainer_compare_title">Compare</string>
+    <string name="trainer_compare_sound">“%1$s”</string>
+    <string name="trainer_compare_sound_hint">“%1$s”, %2$s</string>
+    <string name="trainer_ref_best">Your best try</string>
+    <string name="trainer_ref_model">Model voice</string>
+    <string name="trainer_goal">Goal</string>
+    <string name="trainer_goal_sub">what “%1$s” should look like</string>
+    <string name="trainer_lane_loud">Loud</string>
+    <string name="trainer_lane_voice">Voice</string>
+    <string name="trainer_lane_hiss">Hiss</string>
+    <string name="trainer_lane_vowel">Vowel</string>
+    <string name="trainer_this_try">This try</string>
+    <string name="trainer_just_now">just now</string>
+    <string name="trainer_made_on_phone">made on this phone</string>
+    <string name="trainer_most_different">Most different</string>
+    <string name="trainer_strip_desc">%1$s: loudness, voice, hiss and vowel over time.</string>
+    <string name="trainer_goal_voice_before_pop">on before the pop</string>
+    <string name="trainer_goal_voice_with_pop">on from the pop</string>
+    <string name="trainer_goal_voice_after_short_pop">on right after a short pop</string>
+    <string name="trainer_goal_voice_after_puff">on after a puff of air</string>
+    <string name="trainer_goal_voice_after_hiss">on after the hiss</string>
+    <string name="trainer_goal_voice_with_hiss">on during the hiss</string>
+    <string name="trainer_goal_voice_hum">on from a hum</string>
+    <string name="trainer_goal_voice_on">on</string>
+    <string name="trainer_goal_hiss_short_pop">only a short pop</string>
+    <string name="trainer_goal_hiss_puff">a puff of air</string>
+    <string name="trainer_goal_hiss_long">long, strong hiss</string>
+    <string name="trainer_diff_voice_more_best">Here your voice is on where it was off in your best try.</string>
+    <string name="trainer_diff_voice_less_best">Here your voice is off where it was on in your best try.</string>
+    <string name="trainer_diff_hiss_more_best">Here your hiss is stronger than in your best try.</string>
+    <string name="trainer_diff_hiss_less_best">Here your hiss is weaker than in your best try. Keep the air going.</string>
+    <string name="trainer_diff_loud_more_best">Here you are louder than in your best try.</string>
+    <string name="trainer_diff_loud_less_best">Here you are quieter than in your best try.</string>
+    <string name="trainer_diff_voice_more_model">Here your voice is on where the model voice is off.</string>
+    <string name="trainer_diff_voice_less_model">Here your voice is off where the model voice is on.</string>
+    <string name="trainer_diff_hiss_more_model">Here your hiss is stronger than the model\'s.</string>
+    <string name="trainer_diff_hiss_less_model">Here the model\'s hiss is stronger and longer. Keep the air going before the voice comes in.</string>
+    <string name="trainer_diff_loud_more_model">Here you are louder than the model voice.</string>
+    <string name="trainer_diff_loud_less_model">Here you are quieter than the model voice.</string>
+    <string name="trainer_no_voice">This phone has no offline voice for %1$s, so there is no model voice. Showing your best try instead. You can add a voice in the phone\'s text-to-speech settings.</string>
+    <string name="trainer_no_best">This is the first try to compare. Your next tries will be compared with it.</string>
+    <string name="trainer_model_note">You have not reached “%1$s” yet, so a model voice on this phone said it. Its vowel is placed on your own vowel map.</string>
+    <string name="trainer_compare_loading">Preparing the comparison…</string>
+    <string name="trainer_back_to_result">Back to result</string>
+    <string name="trainer_my_words">My words</string>
+    <string name="trainer_words_title">My words</string>
+    <string name="trainer_words_sub">Pick words to practise</string>
+    <string name="trainer_words_all">All</string>
+    <string name="trainer_words_chosen">Chosen</string>
+    <string name="trainer_words_starts">Starts with “%1$s”</string>
+    <plurals name="trainer_words_count">
+        <item quantity="one">%d chosen</item>
+        <item quantity="other">%d chosen</item>
+    </plurals>
+    <string name="trainer_words_order">Practised in this order</string>
+    <string name="trainer_words_practise">Practise</string>
+    <string name="trainer_words_none">No words chosen yet. Tap a word to choose it.</string>
+    <string name="trainer_words_missing">This version has no practice words for this language.</string>
+    <string name="trainer_word_not_scored">not scored</string>
+    <string name="trainer_key_reached">Reached</string>
+    <string name="trainer_key_found">Found</string>
+    <string name="trainer_key_practised">Practised</string>
+    <string name="trainer_key_open">Open</string>
+    <string name="trainer_key_locked">Locked</string>
+    <string name="trainer_key_not_scored">Not scored</string>
+    <string name="trainer_practise">Practise</string>
+    <string name="trainer_map_pick">Tap a sound to see it here.</string>
+    <string name="trainer_msg_set_aside">Your trainer progress could not be read. It was kept aside on this phone, and the trainer starts fresh.</string>
+    <string name="trainer_msg_newer">Your trainer progress was made by a newer version of Ouver. It was kept aside, and the trainer starts fresh.</string>
+    <string name="trainer_msg_save_failed">Your trainer progress could not be saved. The phone may be full.</string>
+    <string name="trainer_dismiss">Close</string>
+
+    <!-- Speech trainer: the practice-aid notice (M09b, m09 mockups phones.png frame 8, tablets.png frame 4). -->
+    <string name="trainer_notice_title">A practice aid</string>
+    <string name="trainer_notice_lead">The trainer shows how your sounds look to the microphone, so you can practise them on your own.</string>
+    <string name="trainer_notice_checks">It checks voice on or off, hiss, s or sh, hum, and your vowels. Other sounds have a drawing and are marked Not scored.</string>
+    <string name="trainer_notice_checks_bold">voice on or off, hiss, s or sh, hum, and your vowels</string>
+    <string name="trainer_notice_wrong">It can be wrong, more so in a noisy room. A reading is a hint, not a grade.</string>
+    <string name="trainer_notice_private">Only your best try of each sound is recorded, and with the sounds you reached it stays on this phone.</string>
+    <string name="trainer_notice_vibrate">Vibrate with your voice</string>
+    <string name="trainer_notice_vibrate_sub">A pulse when the voice turns on</string>
+    <string name="trainer_notice_start">Start</string>
+    <string name="trainer_aid_open">Open the practice-aid notice</string>
+
+    <!-- Speech trainer: the sound card's "as in" line and the cues under each drawing (M09b). -->
+    <string name="trainer_as_in">as in %1$s</string>
+    <string name="trainer_cues">Cues</string>
+
+    <!-- English exercise set (assets/trainer/exercises-en.tsv). Each <key> is the text to say;
+         each syllable's <key>_hint is the word of its "as in" line. -->
+    <string name="trainer_ex_vowel_a">a</string>
+    <string name="trainer_ex_vowel_a_hint">father</string>
+    <string name="trainer_ex_vowel_i">i</string>
+    <string name="trainer_ex_vowel_i_hint">see</string>
+    <string name="trainer_ex_vowel_u">u</string>
+    <string name="trainer_ex_vowel_u_hint">moon</string>
+    <string name="trainer_ex_vowel_e">e</string>
+    <string name="trainer_ex_vowel_e_hint">bed</string>
+    <string name="trainer_ex_vowel_o">o</string>
+    <string name="trainer_ex_vowel_o_hint">saw</string>
+    <string name="trainer_ex_pa">pa</string>
+    <string name="trainer_ex_pa_hint">park</string>
+    <string name="trainer_ex_pi">pi</string>
+    <string name="trainer_ex_pi_hint">peace</string>
+    <string name="trainer_ex_pu">pu</string>
+    <string name="trainer_ex_pu_hint">pool</string>
+    <string name="trainer_ex_ba">ba</string>
+    <string name="trainer_ex_ba_hint">barn</string>
+    <string name="trainer_ex_bi">bi</string>
+    <string name="trainer_ex_bi_hint">beach</string>
+    <string name="trainer_ex_bu">bu</string>
+    <string name="trainer_ex_bu_hint">boot</string>
+    <string name="trainer_ex_ma">ma</string>
+    <string name="trainer_ex_ma_hint">march</string>
+    <string name="trainer_ex_mi">mi</string>
+    <string name="trainer_ex_mi_hint">meet</string>
+    <string name="trainer_ex_mu">mu</string>
+    <string name="trainer_ex_mu_hint">moon</string>
+    <string name="trainer_ex_da">da</string>
+    <string name="trainer_ex_da_hint">dark</string>
+    <string name="trainer_ex_di">di</string>
+    <string name="trainer_ex_di_hint">deep</string>
+    <string name="trainer_ex_du">du</string>
+    <string name="trainer_ex_du_hint">do</string>
+    <string name="trainer_ex_na">na</string>
+    <string name="trainer_ex_na_hint">banana</string>
+    <string name="trainer_ex_ni">ni</string>
+    <string name="trainer_ex_ni_hint">need</string>
+    <string name="trainer_ex_nu">nu</string>
+    <string name="trainer_ex_nu_hint">noon</string>
+    <string name="trainer_ex_ha">ha</string>
+    <string name="trainer_ex_ha_hint">heart</string>
+    <string name="trainer_ex_hi">hi</string>
+    <string name="trainer_ex_hi_hint">heat</string>
+    <string name="trainer_ex_hu">hu</string>
+    <string name="trainer_ex_hu_hint">hoot</string>
+    <string name="trainer_ex_ta">ta</string>
+    <string name="trainer_ex_ta_hint">tar</string>
+    <string name="trainer_ex_ti">ti</string>
+    <string name="trainer_ex_ti_hint">tea</string>
+    <string name="trainer_ex_tu">tu</string>
+    <string name="trainer_ex_tu_hint">two</string>
+    <string name="trainer_ex_ka">ka</string>
+    <string name="trainer_ex_ka_hint">car</string>
+    <string name="trainer_ex_ki">ki</string>
+    <string name="trainer_ex_ki_hint">key</string>
+    <string name="trainer_ex_ku">ku</string>
+    <string name="trainer_ex_ku_hint">cool</string>
+    <string name="trainer_ex_ga">ga</string>
+    <string name="trainer_ex_ga_hint">garden</string>
+    <string name="trainer_ex_gi">gi</string>
+    <string name="trainer_ex_gi_hint">geese</string>
+    <string name="trainer_ex_gu">gu</string>
+    <string name="trainer_ex_gu_hint">goose</string>
+    <string name="trainer_ex_wa">wa</string>
+    <string name="trainer_ex_wa_hint">watch</string>
+    <string name="trainer_ex_wi">wi</string>
+    <string name="trainer_ex_wi_hint">week</string>
+    <string name="trainer_ex_wu">wu</string>
+    <string name="trainer_ex_wu_hint">woo</string>
+    <string name="trainer_ex_fa">fa</string>
+    <string name="trainer_ex_fa_hint">father</string>
+    <string name="trainer_ex_fi">fi</string>
+    <string name="trainer_ex_fi_hint">feet</string>
+    <string name="trainer_ex_fu">fu</string>
+    <string name="trainer_ex_fu_hint">food</string>
+    <string name="trainer_ex_ya">ya</string>
+    <string name="trainer_ex_ya_hint">yard</string>
+    <string name="trainer_ex_yi">yi</string>
+    <string name="trainer_ex_yi_hint">yield</string>
+    <string name="trainer_ex_yu">yu</string>
+    <string name="trainer_ex_yu_hint">you</string>
+    <string name="trainer_ex_la">la</string>
+    <string name="trainer_ex_la_hint">large</string>
+    <string name="trainer_ex_li">li</string>
+    <string name="trainer_ex_li_hint">leaf</string>
+    <string name="trainer_ex_lu">lu</string>
+    <string name="trainer_ex_lu_hint">loose</string>
+    <string name="trainer_ex_ja">ja</string>
+    <string name="trainer_ex_ja_hint">jar</string>
+    <string name="trainer_ex_ji">ji</string>
+    <string name="trainer_ex_ji_hint">jeep</string>
+    <string name="trainer_ex_ju">ju</string>
+    <string name="trainer_ex_ju_hint">juice</string>
+    <string name="trainer_ex_cha">cha</string>
+    <string name="trainer_ex_cha_hint">charm</string>
+    <string name="trainer_ex_chi">chi</string>
+    <string name="trainer_ex_chi_hint">cheese</string>
+    <string name="trainer_ex_chu">chu</string>
+    <string name="trainer_ex_chu_hint">choose</string>
+    <string name="trainer_ex_sa">sa</string>
+    <string name="trainer_ex_sa_hint">psalm</string>
+    <string name="trainer_ex_si">si</string>
+    <string name="trainer_ex_si_hint">see</string>
+    <string name="trainer_ex_su">su</string>
+    <string name="trainer_ex_su_hint">soon</string>
+    <string name="trainer_ex_va">va</string>
+    <string name="trainer_ex_va_hint">vase</string>
+    <string name="trainer_ex_vi">vi</string>
+    <string name="trainer_ex_vi_hint">veal</string>
+    <string name="trainer_ex_vu">vu</string>
+    <string name="trainer_ex_vu_hint">voodoo</string>
+    <string name="trainer_ex_sha">sha</string>
+    <string name="trainer_ex_sha_hint">sharp</string>
+    <string name="trainer_ex_shi">shi</string>
+    <string name="trainer_ex_shi_hint">sheep</string>
+    <string name="trainer_ex_shu">shu</string>
+    <string name="trainer_ex_shu_hint">shoe</string>
+    <string name="trainer_ex_za">za</string>
+    <string name="trainer_ex_za_hint">bazaar</string>
+    <string name="trainer_ex_zi">zi</string>
+    <string name="trainer_ex_zi_hint">zeal</string>
+    <string name="trainer_ex_zu">zu</string>
+    <string name="trainer_ex_zu_hint">zoo</string>
+    <string name="trainer_ex_ra">ra</string>
+    <string name="trainer_ex_ra_hint">rather</string>
+    <string name="trainer_ex_ri">ri</string>
+    <string name="trainer_ex_ri_hint">reed</string>
+    <string name="trainer_ex_ru">ru</string>
+    <string name="trainer_ex_ru_hint">room</string>
+    <string name="trainer_ex_zha">zha</string>
+    <string name="trainer_ex_zha_hint">mirage</string>
+    <string name="trainer_ex_zhi">zhi</string>
+    <string name="trainer_ex_zhi_hint">regime</string>
+    <string name="trainer_ex_zhu">zhu</string>
+    <string name="trainer_ex_zhu_hint">usual</string>
+    <string name="trainer_ex_dha">tha</string>
+    <string name="trainer_ex_dha_hint">that</string>
+    <string name="trainer_ex_dhi">thi</string>
+    <string name="trainer_ex_dhi_hint">these</string>
+    <string name="trainer_ex_dhu">thu</string>
+    <string name="trainer_ex_dhu_hint">smoothie</string>
+    <string name="trainer_ex_tha">tha</string>
+    <string name="trainer_ex_tha_hint">thumb</string>
+    <string name="trainer_ex_thi">thi</string>
+    <string name="trainer_ex_thi_hint">theme</string>
+    <string name="trainer_ex_thu">thu</string>
+    <string name="trainer_ex_thu_hint">enthuse</string>
+    <string name="trainer_ex_pen">pen</string>
+    <string name="trainer_ex_pool">pool</string>
+    <string name="trainer_ex_bee">bee</string>
+    <string name="trainer_ex_ball">ball</string>
+    <string name="trainer_ex_moon">moon</string>
+    <string name="trainer_ex_me">me</string>
+    <string name="trainer_ex_dog">dog</string>
+    <string name="trainer_ex_door">door</string>
+    <string name="trainer_ex_nose">nose</string>
+    <string name="trainer_ex_knee">knee</string>
+    <string name="trainer_ex_hat">hat</string>
+    <string name="trainer_ex_home">home</string>
+    <string name="trainer_ex_toe">toe</string>
+    <string name="trainer_ex_tea">tea</string>
+    <string name="trainer_ex_key">key</string>
+    <string name="trainer_ex_car">car</string>
+    <string name="trainer_ex_go">go</string>
+    <string name="trainer_ex_goose">goose</string>
+    <string name="trainer_ex_water">water</string>
+    <string name="trainer_ex_we">we</string>
+    <string name="trainer_ex_sing">sing</string>
+    <string name="trainer_ex_ring">ring</string>
+    <string name="trainer_ex_fish">fish</string>
+    <string name="trainer_ex_food">food</string>
+    <string name="trainer_ex_yes">yes</string>
+    <string name="trainer_ex_you">you</string>
+    <string name="trainer_ex_leaf">leaf</string>
+    <string name="trainer_ex_look">look</string>
+    <string name="trainer_ex_jam">jam</string>
+    <string name="trainer_ex_juice">juice</string>
+    <string name="trainer_ex_cheese">cheese</string>
+    <string name="trainer_ex_chair">chair</string>
+    <string name="trainer_ex_sun">sun</string>
+    <string name="trainer_ex_sea">sea</string>
+    <string name="trainer_ex_van">van</string>
+    <string name="trainer_ex_voice">voice</string>
+    <string name="trainer_ex_shoe">shoe</string>
+    <string name="trainer_ex_sheep">sheep</string>
+    <string name="trainer_ex_zoo">zoo</string>
+    <string name="trainer_ex_zip">zip</string>
+    <string name="trainer_ex_red">red</string>
+    <string name="trainer_ex_rain">rain</string>
+    <string name="trainer_ex_measure">measure</string>
+    <string name="trainer_ex_beige">beige</string>
+    <string name="trainer_ex_this">this</string>
+    <string name="trainer_ex_that">that</string>
+    <string name="trainer_ex_thumb">thumb</string>
+    <string name="trainer_ex_three">three</string>
+
+    <!-- Cues shown under each mouth drawing (res/drawable/mouth_*.xml): short, plain, two or three each. -->
+    <string-array name="trainer_cue_mouth_vowel_a"><item>Mouth wide open</item><item>Tongue low and flat</item><item>Voice on</item></string-array>
+    <string-array name="trainer_cue_mouth_vowel_i"><item>Lips spread</item><item>Tongue high at the front</item><item>Voice on</item></string-array>
+    <string-array name="trainer_cue_mouth_vowel_u"><item>Lips round</item><item>Tongue high at the back</item><item>Voice on</item></string-array>
+    <string-array name="trainer_cue_mouth_vowel_e"><item>Mouth half open</item><item>Tongue at the front</item><item>Voice on</item></string-array>
+    <string-array name="trainer_cue_mouth_vowel_o"><item>Lips round</item><item>Mouth half open</item><item>Voice on</item></string-array>
+    <string-array name="trainer_cue_mouth_p"><item>Lips closed</item><item>Puff of air</item><item>Voice after the puff</item></string-array>
+    <string-array name="trainer_cue_mouth_b"><item>Lips closed</item><item>Short pop</item><item>Voice on at once</item></string-array>
+    <string-array name="trainer_cue_mouth_m"><item>Lips closed</item><item>Air through the nose</item><item>Voice on: a hum</item></string-array>
+    <string-array name="trainer_cue_mouth_d"><item>Tongue tip up</item><item>Short pop</item><item>Voice on at once</item></string-array>
+    <string-array name="trainer_cue_mouth_n"><item>Tongue tip up</item><item>Air through the nose</item><item>Voice on: a hum</item></string-array>
+    <string-array name="trainer_cue_mouth_h"><item>Mouth open</item><item>Breathe out</item><item>Voice off</item></string-array>
+    <string-array name="trainer_cue_mouth_t"><item>Tongue tip up</item><item>Puff of air</item><item>Voice after the puff</item></string-array>
+    <string-array name="trainer_cue_mouth_k"><item>Back of the tongue up</item><item>Puff of air</item><item>Voice after the puff</item></string-array>
+    <string-array name="trainer_cue_mouth_g"><item>Back of the tongue up</item><item>Short pop</item><item>Voice on at once</item></string-array>
+    <string-array name="trainer_cue_mouth_w"><item>Lips round</item><item>Open into the vowel</item><item>Voice on</item></string-array>
+    <string-array name="trainer_cue_mouth_f"><item>Top teeth on the lower lip</item><item>Soft air</item><item>Voice off</item></string-array>
+    <string-array name="trainer_cue_mouth_y"><item>Tongue high at the front</item><item>Glide into the vowel</item><item>Voice on</item></string-array>
+    <string-array name="trainer_cue_mouth_l"><item>Tongue tip up</item><item>Air around the sides</item><item>Voice on</item></string-array>
+    <string-array name="trainer_cue_mouth_j"><item>Tongue up behind the ridge</item><item>Short pop into a buzz</item><item>Voice on</item></string-array>
+    <string-array name="trainer_cue_mouth_ch"><item>Tongue up behind the ridge</item><item>Pop into a hiss</item><item>Voice off</item></string-array>
+    <string-array name="trainer_cue_mouth_s"><item>Tongue tip close to the ridge</item><item>Sharp hiss</item><item>Voice off</item></string-array>
+    <string-array name="trainer_cue_mouth_v"><item>Top teeth on the lower lip</item><item>Soft buzz</item><item>Voice on</item></string-array>
+    <string-array name="trainer_cue_mouth_sh"><item>Tongue further back</item><item>Lips forward</item><item>Voice off</item></string-array>
+    <string-array name="trainer_cue_mouth_z"><item>Tongue tip close to the ridge</item><item>Hiss with a buzz</item><item>Voice on</item></string-array>
+    <string-array name="trainer_cue_mouth_r"><item>Tongue tip curled up, not touching</item><item>Lips a little round</item><item>Voice on</item></string-array>
+    <string-array name="trainer_cue_mouth_zh"><item>Tongue further back</item><item>Lips forward</item><item>Voice on</item></string-array>
+    <string-array name="trainer_cue_mouth_dh"><item>Tongue between teeth</item><item>Soft buzz</item><item>Voice on</item></string-array>
+    <string-array name="trainer_cue_mouth_th"><item>Tongue between teeth</item><item>Soft air</item><item>Voice off</item></string-array>
+    <string-array name="trainer_cue_mouth_ng"><item>Back of the tongue up</item><item>Air through the nose</item><item>Voice on: a hum</item></string-array>
+    <!-- Cues for the Portuguese drawings (M09c). Portuguese p t k have only a short lag and b d g
+         are voiced before the release (research §10), so their stops have their own drawings. -->
+    <string-array name="trainer_cue_mouth_pt_p"><item>Lips closed</item><item>Short pop, no puff</item><item>Voice right after the pop</item></string-array>
+    <string-array name="trainer_cue_mouth_pt_b"><item>Lips closed</item><item>Voice on before the pop</item><item>Short pop</item></string-array>
+    <string-array name="trainer_cue_mouth_pt_t"><item>Tongue tip on the top teeth</item><item>Short pop, no puff</item><item>Voice right after the pop</item></string-array>
+    <string-array name="trainer_cue_mouth_pt_d"><item>Tongue tip on the top teeth</item><item>Voice on before the pop</item><item>Short pop</item></string-array>
+    <string-array name="trainer_cue_mouth_pt_k"><item>Back of the tongue up</item><item>Short pop, no puff</item><item>Voice right after the pop</item></string-array>
+    <string-array name="trainer_cue_mouth_pt_g"><item>Back of the tongue up</item><item>Voice on before the pop</item><item>Short pop</item></string-array>
+    <string-array name="trainer_cue_mouth_nh"><item>Middle of the tongue on the roof</item><item>Air through the nose</item><item>Voice on: a hum</item></string-array>
+    <string-array name="trainer_cue_mouth_lh"><item>Middle of the tongue on the roof</item><item>Air around the sides</item><item>Voice on</item></string-array>
+    <string-array name="trainer_cue_mouth_rr"><item>Back of the tongue near the throat</item><item>Rough air at the back</item><item>Voice on</item></string-array>
+    <string-array name="trainer_cue_mouth_tap"><item>Tongue tip up</item><item>One quick tap</item><item>Voice on</item></string-array>
+
+    <!-- European Portuguese exercise set (assets/trainer/exercises-pt.tsv, M09c). Each <key> is the
+         Portuguese text to say and each syllable's <key>_hint the Portuguese word of its "as in" line.
+         They are the targets themselves, the same in every app language, so they are not translated.
+         The words around them (trainer_as_in, the cues above) are translated as usual. -->
+    <string name="trainer_ex_pt_vowel_a" translatable="false">a</string>
+    <string name="trainer_ex_pt_vowel_a_hint" translatable="false">pá</string>
+    <string name="trainer_ex_pt_vowel_i" translatable="false">i</string>
+    <string name="trainer_ex_pt_vowel_i_hint" translatable="false">vi</string>
+    <string name="trainer_ex_pt_vowel_u" translatable="false">u</string>
+    <string name="trainer_ex_pt_vowel_u_hint" translatable="false">tu</string>
+    <string name="trainer_ex_pt_vowel_e" translatable="false">ê</string>
+    <string name="trainer_ex_pt_vowel_e_hint" translatable="false">vê</string>
+    <string name="trainer_ex_pt_vowel_o" translatable="false">ô</string>
+    <string name="trainer_ex_pt_vowel_o_hint" translatable="false">avô</string>
+    <string name="trainer_ex_pt_pa" translatable="false">pa</string>
+    <string name="trainer_ex_pt_pa_hint" translatable="false">pato</string>
+    <string name="trainer_ex_pt_pi" translatable="false">pi</string>
+    <string name="trainer_ex_pt_pi_hint" translatable="false">pipa</string>
+    <string name="trainer_ex_pt_pu" translatable="false">pu</string>
+    <string name="trainer_ex_pt_pu_hint" translatable="false">pulo</string>
+    <string name="trainer_ex_pt_ba" translatable="false">ba</string>
+    <string name="trainer_ex_pt_ba_hint" translatable="false">barco</string>
+    <string name="trainer_ex_pt_bi" translatable="false">bi</string>
+    <string name="trainer_ex_pt_bi_hint" translatable="false">bico</string>
+    <string name="trainer_ex_pt_bu" translatable="false">bu</string>
+    <string name="trainer_ex_pt_bu_hint" translatable="false">burro</string>
+    <string name="trainer_ex_pt_ma" translatable="false">ma</string>
+    <string name="trainer_ex_pt_ma_hint" translatable="false">mala</string>
+    <string name="trainer_ex_pt_mi" translatable="false">mi</string>
+    <string name="trainer_ex_pt_mi_hint" translatable="false">mimo</string>
+    <string name="trainer_ex_pt_mu" translatable="false">mu</string>
+    <string name="trainer_ex_pt_mu_hint" translatable="false">muro</string>
+    <string name="trainer_ex_pt_ta" translatable="false">ta</string>
+    <string name="trainer_ex_pt_ta_hint" translatable="false">taça</string>
+    <string name="trainer_ex_pt_ti" translatable="false">ti</string>
+    <string name="trainer_ex_pt_ti_hint" translatable="false">tio</string>
+    <string name="trainer_ex_pt_tu" translatable="false">tu</string>
+    <string name="trainer_ex_pt_tu_hint" translatable="false">tubo</string>
+    <string name="trainer_ex_pt_da" translatable="false">da</string>
+    <string name="trainer_ex_pt_da_hint" translatable="false">dado</string>
+    <string name="trainer_ex_pt_di" translatable="false">di</string>
+    <string name="trainer_ex_pt_di_hint" translatable="false">dica</string>
+    <string name="trainer_ex_pt_du" translatable="false">du</string>
+    <string name="trainer_ex_pt_du_hint" translatable="false">duro</string>
+    <string name="trainer_ex_pt_na" translatable="false">na</string>
+    <string name="trainer_ex_pt_na_hint" translatable="false">nata</string>
+    <string name="trainer_ex_pt_ni" translatable="false">ni</string>
+    <string name="trainer_ex_pt_ni_hint" translatable="false">ninho</string>
+    <string name="trainer_ex_pt_nu" translatable="false">nu</string>
+    <string name="trainer_ex_pt_nu_hint" translatable="false">nuvem</string>
+    <string name="trainer_ex_pt_ka" translatable="false">ca</string>
+    <string name="trainer_ex_pt_ka_hint" translatable="false">cama</string>
+    <string name="trainer_ex_pt_ki" translatable="false">qui</string>
+    <string name="trainer_ex_pt_ki_hint" translatable="false">quilo</string>
+    <string name="trainer_ex_pt_ku" translatable="false">cu</string>
+    <string name="trainer_ex_pt_ku_hint" translatable="false">cubo</string>
+    <string name="trainer_ex_pt_ga" translatable="false">ga</string>
+    <string name="trainer_ex_pt_ga_hint" translatable="false">galo</string>
+    <string name="trainer_ex_pt_gi" translatable="false">gui</string>
+    <string name="trainer_ex_pt_gi_hint" translatable="false">guitarra</string>
+    <string name="trainer_ex_pt_gu" translatable="false">gu</string>
+    <string name="trainer_ex_pt_gu_hint" translatable="false">gula</string>
+    <string name="trainer_ex_pt_fa" translatable="false">fa</string>
+    <string name="trainer_ex_pt_fa_hint" translatable="false">fada</string>
+    <string name="trainer_ex_pt_fi" translatable="false">fi</string>
+    <string name="trainer_ex_pt_fi_hint" translatable="false">figo</string>
+    <string name="trainer_ex_pt_fu" translatable="false">fu</string>
+    <string name="trainer_ex_pt_fu_hint" translatable="false">fumo</string>
+    <string name="trainer_ex_pt_va" translatable="false">va</string>
+    <string name="trainer_ex_pt_va_hint" translatable="false">vaso</string>
+    <string name="trainer_ex_pt_vi" translatable="false">vi</string>
+    <string name="trainer_ex_pt_vi_hint" translatable="false">vila</string>
+    <string name="trainer_ex_pt_vu" translatable="false">vu</string>
+    <string name="trainer_ex_pt_vu_hint" translatable="false">vulto</string>
+    <string name="trainer_ex_pt_nha" translatable="false">nha</string>
+    <string name="trainer_ex_pt_nha_hint" translatable="false">manhã</string>
+    <string name="trainer_ex_pt_nhi" translatable="false">nhi</string>
+    <string name="trainer_ex_pt_nhi_hint" translatable="false">galinhinha</string>
+    <string name="trainer_ex_pt_nhu" translatable="false">nhu</string>
+    <string name="trainer_ex_pt_nhu_hint" translatable="false">nenhum</string>
+    <string name="trainer_ex_pt_rra" translatable="false">ra</string>
+    <string name="trainer_ex_pt_rra_hint" translatable="false">rato</string>
+    <string name="trainer_ex_pt_rri" translatable="false">ri</string>
+    <string name="trainer_ex_pt_rri_hint" translatable="false">rio</string>
+    <string name="trainer_ex_pt_rru" translatable="false">ru</string>
+    <string name="trainer_ex_pt_rru_hint" translatable="false">rua</string>
+    <string name="trainer_ex_pt_sa" translatable="false">sa</string>
+    <string name="trainer_ex_pt_sa_hint" translatable="false">sala</string>
+    <string name="trainer_ex_pt_si" translatable="false">si</string>
+    <string name="trainer_ex_pt_si_hint" translatable="false">sino</string>
+    <string name="trainer_ex_pt_su" translatable="false">su</string>
+    <string name="trainer_ex_pt_su_hint" translatable="false">sumo</string>
+    <string name="trainer_ex_pt_za" translatable="false">za</string>
+    <string name="trainer_ex_pt_za_hint" translatable="false">zarpar</string>
+    <string name="trainer_ex_pt_zi" translatable="false">zi</string>
+    <string name="trainer_ex_pt_zi_hint" translatable="false">zinco</string>
+    <string name="trainer_ex_pt_zu" translatable="false">zu</string>
+    <string name="trainer_ex_pt_zu_hint" translatable="false">zumbido</string>
+    <string name="trainer_ex_pt_cha" translatable="false">cha</string>
+    <string name="trainer_ex_pt_cha_hint" translatable="false">chave</string>
+    <string name="trainer_ex_pt_chi" translatable="false">chi</string>
+    <string name="trainer_ex_pt_chi_hint" translatable="false">chinelo</string>
+    <string name="trainer_ex_pt_chu" translatable="false">chu</string>
+    <string name="trainer_ex_pt_chu_hint" translatable="false">chuva</string>
+    <string name="trainer_ex_pt_ja" translatable="false">ja</string>
+    <string name="trainer_ex_pt_ja_hint" translatable="false">janela</string>
+    <string name="trainer_ex_pt_ji" translatable="false">ji</string>
+    <string name="trainer_ex_pt_ji_hint" translatable="false">girafa</string>
+    <string name="trainer_ex_pt_ju" translatable="false">ju</string>
+    <string name="trainer_ex_pt_ju_hint" translatable="false">julho</string>
+    <string name="trainer_ex_pt_la" translatable="false">la</string>
+    <string name="trainer_ex_pt_la_hint" translatable="false">lata</string>
+    <string name="trainer_ex_pt_li" translatable="false">li</string>
+    <string name="trainer_ex_pt_li_hint" translatable="false">livro</string>
+    <string name="trainer_ex_pt_lu" translatable="false">lu</string>
+    <string name="trainer_ex_pt_lu_hint" translatable="false">lua</string>
+    <string name="trainer_ex_pt_lha" translatable="false">lha</string>
+    <string name="trainer_ex_pt_lha_hint" translatable="false">palha</string>
+    <string name="trainer_ex_pt_lhi" translatable="false">lhi</string>
+    <string name="trainer_ex_pt_lhi_hint" translatable="false">olhinho</string>
+    <string name="trainer_ex_pt_lhu" translatable="false">lhu</string>
+    <string name="trainer_ex_pt_lhu_hint" translatable="false">barulho</string>
+    <string name="trainer_ex_pt_pato" translatable="false">pato</string>
+    <string name="trainer_ex_pt_pao" translatable="false">pão</string>
+    <string name="trainer_ex_pt_bola" translatable="false">bola</string>
+    <string name="trainer_ex_pt_bebe" translatable="false">bebé</string>
+    <string name="trainer_ex_pt_mao" translatable="false">mão</string>
+    <string name="trainer_ex_pt_mesa" translatable="false">mesa</string>
+    <string name="trainer_ex_pt_tia" translatable="false">tia</string>
+    <string name="trainer_ex_pt_tudo" translatable="false">tudo</string>
+    <string name="trainer_ex_pt_dedo" translatable="false">dedo</string>
+    <string name="trainer_ex_pt_dia" translatable="false">dia</string>
+    <string name="trainer_ex_pt_nariz" translatable="false">nariz</string>
+    <string name="trainer_ex_pt_nove" translatable="false">nove</string>
+    <string name="trainer_ex_pt_casa" translatable="false">casa</string>
+    <string name="trainer_ex_pt_copo" translatable="false">copo</string>
+    <string name="trainer_ex_pt_gato" translatable="false">gato</string>
+    <string name="trainer_ex_pt_gota" translatable="false">gota</string>
+    <string name="trainer_ex_pt_faca" translatable="false">faca</string>
+    <string name="trainer_ex_pt_fogo" translatable="false">fogo</string>
+    <string name="trainer_ex_pt_vaca" translatable="false">vaca</string>
+    <string name="trainer_ex_pt_vela" translatable="false">vela</string>
+    <string name="trainer_ex_pt_vinho" translatable="false">vinho</string>
+    <string name="trainer_ex_pt_banho" translatable="false">banho</string>
+    <string name="trainer_ex_pt_rato" translatable="false">rato</string>
+    <string name="trainer_ex_pt_rua" translatable="false">rua</string>
+    <string name="trainer_ex_pt_sapo" translatable="false">sapo</string>
+    <string name="trainer_ex_pt_sino" translatable="false">sino</string>
+    <string name="trainer_ex_pt_zero" translatable="false">zero</string>
+    <string name="trainer_ex_pt_zebra" translatable="false">zebra</string>
+    <string name="trainer_ex_pt_chave" translatable="false">chave</string>
+    <string name="trainer_ex_pt_chuva" translatable="false">chuva</string>
+    <string name="trainer_ex_pt_janela" translatable="false">janela</string>
+    <string name="trainer_ex_pt_jogo" translatable="false">jogo</string>
+    <string name="trainer_ex_pt_lua" translatable="false">lua</string>
+    <string name="trainer_ex_pt_lata" translatable="false">lata</string>
+    <string name="trainer_ex_pt_olho" translatable="false">olho</string>
+    <string name="trainer_ex_pt_filho" translatable="false">filho</string>
+    <string name="trainer_ex_pt_cara" translatable="false">cara</string>
+    <string name="trainer_ex_pt_pera" translatable="false">pera</string>
+
+    <!-- M11: Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_group_captions">Captions</string>
+    <string name="settings_group_captions_hint">Languages, voices, history</string>
+    <string name="settings_group_outputs">Outputs and devices</string>
+    <string name="settings_group_outputs_hint">Display, smartband, microphone</string>
+    <string name="settings_group_relay">Notification relay</string>
+    <string name="settings_group_data">Data</string>
+    <string name="settings_group_about">About</string>
+    <string name="settings_group_about_hint">Privacy, guide, creator</string>
+    <string name="settings_languages">Languages</string>
+    <string name="settings_languages_detail">%1$d downloaded</string>
+    <string name="settings_languages_none">None downloaded yet</string>
+    <!-- M12d: Caption languages page, App group, full screen, captions globe in phone portrait. -->
+    <string name="languages_title">Caption languages</string>
+    <string name="languages_storage">Phone</string>
+    <string name="languages_storage_line">Caption models use %1$s · %2$s free</string>
+    <string name="languages_in_use">In use</string>
+    <string name="languages_standard">Standard</string>
+    <string name="languages_accurate">More accurate</string>
+    <string name="languages_non_commercial">Non-commercial</string>
+    <string name="languages_not_downloaded">Not downloaded · %1$s</string>
+    <string name="languages_downloading">Downloading · %1$s of %2$s</string>
+    <string name="languages_ready">Ready · %1$s</string>
+    <string name="languages_download">Download %1$s</string>
+    <string name="languages_cancel_download">Cancel download of %1$s</string>
+    <string name="languages_delete">Delete %1$s</string>
+    <string name="languages_retry">Download %1$s again</string>
+    <string name="languages_model_name">%1$s, %2$s</string>
+    <string name="languages_delete_title">Delete %1$s?</string>
+    <string name="languages_delete_body">This frees about %1$s. You can download it again at any time.</string>
+    <string name="languages_delete_confirm">Delete</string>
+    <string name="languages_in_use_title">%1$s is in use</string>
+    <string name="languages_in_use_body">Captions use this model. Choose what captions use instead, then it is deleted.</string>
+    <string name="languages_in_use_none">Captions use this model, and no other model is ready. Download another language first.</string>
+    <string name="languages_in_use_running">Captions are running with this model. Stop captions first, then delete it.</string>
+    <string name="languages_switch_delete">Switch and delete</string>
+    <string name="languages_menu_download">Download</string>
+    <string name="captions_language_button">Caption language: %1$s</string>
+    <string name="settings_group_app">App</string>
+    <string name="settings_group_app_hint">Language, full screen</string>
+    <string name="settings_app_language">App language</string>
+    <string name="app_language_default">Phone default</string>
+    <string name="app_language_default_detail">Phone default · %1$s</string>
+    <string name="app_language_explain">The language of Ouver\'s buttons and pages. Captions keep their own language.</string>
+    <string name="settings_full_screen">Full screen</string>
+    <string name="settings_full_screen_on">Bars hidden; swipe from an edge to show them</string>
+    <string name="settings_full_screen_off">Status and navigation bars always show</string>
+    <string name="lang_name_en" translatable="false">English</string>
+    <string name="lang_name_pt" translatable="false">Português</string>
+    <string name="lang_name_de" translatable="false">Deutsch</string>
+    <string name="lang_name_fr" translatable="false">Français</string>
+    <string name="lang_name_it" translatable="false">Italiano</string>
+    <string name="lang_name_es" translatable="false">Español</string>
+    <string name="settings_voices">Voices</string>
+    <string name="settings_voices_none">None saved yet</string>
+    <plurals name="settings_voices_count">
+        <item quantity="one">%1$d voice saved</item>
+        <item quantity="other">%1$d voices saved</item>
+    </plurals>
+    <string name="settings_voices_model_missing">Your voice is saved. Download the voice model to use it.</string>
+    <string name="settings_call_me">Call-me mode</string>
+    <string name="settings_call_me_on">Waits for “%1$s”</string>
+    <string name="settings_call_me_off">Off</string>
+    <string name="settings_history">History</string>
+    <string name="settings_history_detail">Search past captions</string>
+    <string name="settings_warning_detail">What the Warning button says</string>
+    <string name="settings_display">Ouver display</string>
+    <string name="settings_display_detail">Pair, connect and test</string>
+    <string name="settings_smartband">Smartband mode</string>
+    <string name="settings_smartband_detail">Captions as notifications</string>
+    <string name="settings_vibrate">Vibrate</string>
+    <string name="settings_vibrate_detail">Screen off</string>
+    <string name="settings_microphone">Microphone</string>
+    <string name="settings_microphone_detail">Phone microphone</string>
+    <string name="settings_microphone_detail_device">Ouver device microphone</string>
+    <string name="settings_relay">Show on the display</string>
+    <string name="settings_relay_off">Off</string>
+    <plurals name="settings_relay_on">
+        <item quantity="one">On · %1$d app</item>
+        <item quantity="other">On · %1$d apps</item>
+    </plurals>
+    <string name="settings_relay_none">Off · no apps chosen</string>
+    <string name="settings_data_copy">Data copy</string>
+    <string name="settings_last_saved">Last saved %1$s</string>
+    <string name="settings_never_saved">Not saved yet</string>
+    <string name="settings_privacy">Privacy</string>
+    <string name="settings_privacy_detail">Everything stays on this phone</string>
+    <string name="settings_attribution">Attribution</string>
+    <string name="settings_attribution_detail">Libraries, fonts and data</string>
+    <string name="settings_guide">User guide</string>
+    <string name="settings_guide_detail">Pictures of every screen</string>
+    <string name="settings_made_by">Made by Developkings</string>
+    <string name="settings_report">Report a problem</string>
+    <string name="settings_report_detail">Opens GitHub issues</string>
+    <string name="settings_footer">Ouver %1$s · PolyForm Noncommercial 1.0.0</string>
+    <string name="settings_storage">Phone</string>
+    <string name="settings_storage_models">Language models</string>
+    <string name="settings_storage_data">Your data</string>
+    <string name="settings_no_browser">No app on this phone can open the link.</string>
+    <string name="settings_no_picker">No file picker is turned on on this phone, so the file cannot be chosen.</string>
+    <string name="settings_debug_only">Debug build only</string>
+
+    <!-- M11: Data copy -->
+    <string name="copy_lead">Android backup is off, so the copy you save is the only backup of your data.</string>
+    <string name="copy_holds">A copy holds</string>
+    <string name="copy_count_dictionary">Dictionary words</string>
+    <string name="copy_count_trainer">Trainer sounds</string>
+    <string name="copy_count_words">Learned words</string>
+    <string name="copy_count_voices">Voice profiles</string>
+    <string name="copy_count_history">Caption lines</string>
+    <string name="copy_count_settings">Settings</string>
+    <string name="copy_count_all">All</string>
+    <string name="copy_not_included">Not included: language models (download them again) and the paired display.</string>
+    <string name="copy_save">Save a copy</string>
+    <string name="copy_save_note">One file, saved where you choose</string>
+    <string name="copy_load">Load a copy</string>
+    <string name="copy_load_note">Checked first; a safety copy is made</string>
+    <string name="copy_saving">Saving the copy…</string>
+    <string name="copy_checking">Checking the file…</string>
+    <string name="copy_loading">Loading the copy. Ouver starts again when it is done.</string>
+    <string name="copy_safety">Safety copies</string>
+    <string name="copy_safety_none">None yet. One is saved on this phone before every load, and the newest three are kept.</string>
+    <string name="copy_safety_load">Before loading a copy</string>
+    <string name="copy_safety_restore">Before restoring a safety copy</string>
+    <string name="copy_safety_meta">%1$s · %2$s</string>
+    <string name="copy_restore">Restore</string>
+    <string name="copy_review_title">Replace your data?</string>
+    <string name="copy_review_restore_title">Restore this safety copy?</string>
+    <string name="copy_review_body">This copy replaces the dictionary, trainer progress, learned words, voices, caption history and settings on this phone.</string>
+    <string name="copy_review_file">File checked: Ouver copy from %1$s, version %2$d</string>
+    <string name="copy_review_safety">Safety copy checked. %1$s, made:</string>
+    <string name="copy_review_safety_load">Before loading a copy</string>
+    <string name="copy_review_safety_restore">Before restoring a safety copy</string>
+    <string name="copy_review_safety_first">A safety copy of your current data is saved first, so you can go back</string>
+    <string name="copy_review_restart">Ouver starts again after loading.</string>
+    <string name="copy_cancel">Cancel</string>
+    <string name="copy_replace">Replace</string>
+    <string name="copy_close">Close</string>
+    <string name="copy_saved">Copy saved. Keep it somewhere safe: it holds your voice profiles.</string>
+    <string name="copy_save_failed">The copy could not be saved, so the unfinished file was removed. Check there is space where you save it, then try again.</string>
+    <string name="copy_refused_not_copy">This file is not an Ouver data copy, so nothing on this phone changed.</string>
+    <string name="copy_refused_other_app">This file belongs to another app, so nothing on this phone changed.</string>
+    <string name="copy_refused_newer">This copy comes from a newer version of Ouver. Update Ouver, then load it again. Nothing on this phone changed.</string>
+    <string name="copy_refused_damaged">This copy is damaged or incomplete, so it was not loaded. Nothing on this phone changed.</string>
+    <string name="copy_refused_too_large">This file is too large to be an Ouver copy, so nothing on this phone changed.</string>
+    <string name="copy_failed_not_ready">The checked file was lost. Pick it again.</string>
+    <string name="copy_failed_space">There is not enough free space for the copy and a safety copy. Free some space, then try again. Nothing on this phone changed.</string>
+    <string name="copy_failed_safety">The safety copy could not be saved, so the copy was not loaded. Nothing on this phone changed.</string>
+    <string name="copy_failed_write">The copy could not be loaded, so your data was put back as it was.</string>
+    <string name="copy_dismiss">Dismiss</string>
+
+    <!-- M11: Privacy. Every denial names its scope in the same sentence (Shared knowledge guides/data-copy.md). -->
+    <string name="privacy_hero_title">It stays on this phone</string>
+    <string name="privacy_hero_sub">Ouver has no accounts, analytics or ads.</string>
+    <string name="privacy_stored">What is stored</string>
+    <string name="privacy_stored_short">Settings, your name, voices, caption history, dictionary, trainer progress with best tries and chosen words, learned words and language models, all on this phone.</string>
+    <string name="privacy_network">Network use</string>
+    <string name="privacy_network_short">Only to download language models, which are checked before use.</string>
+    <string name="privacy_voices">Voice profiles</string>
+    <string name="privacy_voices_short">Stored only on this phone. Another person is recorded only after they agree.</string>
+    <string name="privacy_notifications">Notifications</string>
+    <string name="privacy_notifications_short">Off until you turn them on. Shown only on your display, never logged.</string>
+    <string name="privacy_backups">Backups</string>
+    <string name="privacy_backups_short">Android backup is off. The copy you save is the only one.</string>
+    <string name="privacy_full">Full privacy policy</string>
+    <string name="privacy_read_full">Read in full</string>
+    <string name="privacy_check_stays">Everything stays on this phone</string>
+    <string name="privacy_check_no_accounts">No accounts, analytics or ads in Ouver</string>
+    <string name="privacy_check_online">Online only to download models</string>
+    <string name="privacy_check_consent">Voices recorded only with consent</string>
+    <string name="privacy_check_relay">Notification content is only shown, never logged</string>
+    <string name="privacy_full_title">Privacy policy</string>
+    <string name="privacy_section_stored">What is stored</string>
+    <string name="privacy_stored_1">Ouver keeps these in its private storage on this phone: your settings and the name for call-me mode, voice profiles, caption history, dictionary entries with their recordings, trainer progress with the recording of your best try of each sound and your chosen practice words, learned words, the paired display and the language models you download.</string>
+    <string name="privacy_section_where">Where it stays</string>
+    <string name="privacy_where_1">Learned words, dictionary entries with their recordings and trainer progress with its best tries stay on this phone.</string>
+    <string name="privacy_where_2">Voice profiles are biometric data: each holds a sample of how one person\'s voice sounds. They are stored only on this phone, and are never sent off it or written to a log.</string>
+    <string name="privacy_where_3">Deleting a voice profile deletes its voice sample too.</string>
+    <string name="privacy_where_4">Another person is recorded only after they agree to the consent notice shown on the screen.</string>
+    <string name="privacy_section_shared">What is shared</string>
+    <string name="privacy_shared_1">Ouver goes online only to download language models, and checks each download before using it.</string>
+    <string name="privacy_shared_2">Your data leaves this phone only when you save a data copy to a place you choose.</string>
+    <string name="privacy_shared_3">Captions reach your display or smartband only when you turn those on.</string>
+    <string name="privacy_shared_4">Notification relay is off until you turn it on. It shows a notification only on your connected display, and the content is never logged or kept on this phone.</string>
+    <string name="privacy_section_copies">Copies</string>
+    <string name="privacy_copies_1">Android backup is off for Ouver, so the only copy of your data is the one you save in Settings, Data copy.</string>
+    <string name="privacy_copies_2">A data copy holds your settings, voice profiles, caption history, dictionary with its recordings, trainer progress with best tries and chosen words, and learned words. Keep it somewhere safe, as it holds your voice profiles.</string>
+    <string name="privacy_copies_3">Downloaded language models and the paired display are not in a copy. Download the models again after loading one.</string>
+    <string name="privacy_copies_4">Before a copy is loaded, Ouver saves a safety copy of the current data on this phone, and keeps the newest three.</string>
+
+    <!-- M11: Attribution and About -->
+    <string name="attribution_intro">Ouver is built on free, open work. Tap a row for its full licence.</string>
+    <string name="attribution_code">Code</string>
+    <string name="attribution_fonts">Fonts</string>
+    <string name="attribution_data">Data</string>
+    <string name="attribution_source">Open the source</string>
+    <string name="attribution_licence_page">Read the licence</string>
+    <string name="attribution_licence_missing">The licence text could not be read. Open the source to read it.</string>
+    <string name="about_version">Version %1$s · Made by Developkings</string>
+    <string name="about_open_repo">Open the repository</string>
+    <string name="about_test_build">Test build for testers. This is not the final app: the final app will ask you to uninstall this one first, so save a data copy to keep your progress.</string>
+    <string name="about_description">Live captions for deaf and hard-of-hearing people, fully offline. Free for personal use; the code is open on GitHub.</string>
+    <string name="about_licence" translatable="false">PolyForm Noncommercial 1.0.0</string>
+    <!-- Supporter block on About (M09d-b). The association's and the person's names are proper names and stay as written. -->
+    <string name="about_supporter_label">Supported by</string>
+    <string name="about_supporter_text">This project has the support of %1$s.</string>
+    <string name="about_supporter_logo">Logo of %1$s</string>
+    <string name="about_supporter_thanks">With thanks to %1$s, President of the association.</string>
+    <string name="supporter_ouvir_name" translatable="false">OUVIR – Associação Portuguesa de Portadores de Próteses e Implantes Auditivos</string>
+    <string name="supporter_ouvir_short" translatable="false">OUVIR</string>
+    <string name="supporter_ouvir_president" translatable="false">António Ricardo Antunes Miranda</string>
+    <string name="attribution_permission">Used with permission</string>
+</resources>

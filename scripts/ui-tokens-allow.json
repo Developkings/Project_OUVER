@@ -1,0 +1,7 @@
+[
+  {
+    "file": "app/src/debug/kotlin/org/ouver/app/recording/RecordingParts.kt",
+    "contains": "0.8f to Color.Black, 1f to Color.Transparent",
+    "reason": "Alpha mask for a DstIn fade at the row's end: only the alpha is used, so black is not a colour anyone sees."
+  }
+]

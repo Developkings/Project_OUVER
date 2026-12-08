@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher icon background (approved version 3, docs/mockups/icon/): deep base with a lighter swell from the bottom left. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M0,0H108V108H0Z" android:fillColor="@color/ouver_ink_1" />
+    <path android:pathData="M-58,108A78,78 0,1 0,98 108A78,78 0,1 0,-58 108Z" android:fillColor="@color/ouver_ink_2" />
+    <path android:pathData="M-28,108A48,48 0,1 0,68 108A48,48 0,1 0,-28 108Z" android:fillColor="@color/ouver_ink_0" />
+</vector>

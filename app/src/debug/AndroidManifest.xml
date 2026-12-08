@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only: lets the screen-off test start the service from adb while the app is visible,
+     and adds the component gallery (started from adb, no launcher entry). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application>
+        <service
+            android:name=".service.CaptionService"
+            android:exported="true"
+            tools:replace="android:exported" />
+        <activity
+            android:name=".gallery.GalleryActivity"
+            android:exported="true"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize"
+            android:theme="@style/Theme.Ouver" />
+        <!-- The recording test (M03): its own launcher entry, so it is easy to find on a test phone. -->
+        <activity
+            android:name=".recording.RecordingActivity"
+            android:exported="true"
+            android:label="@string/rec_app_label"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
+            android:theme="@style/Theme.Ouver">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- The captions model bench (M09e item 4): Nemotron and Vosk side by side. Its own launcher entry. -->
+        <activity
+            android:name=".bench.BenchActivity"
+            android:exported="true"
+            android:label="@string/bench_app_label"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden"
+            android:theme="@style/Theme.Ouver">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.recordings"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/recording_exports" />
+        </provider>
+    </application>
+</manifest>

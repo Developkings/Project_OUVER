@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Resource copies of the tokens in ui/design/Tokens.kt, for the window and the launcher icon.
+         Keep them equal to OuverColor. -->
+    <color name="ouver_ink_0">#FF04181A</color>
+    <color name="ouver_ink_1">#FF082427</color>
+    <color name="ouver_ink_2">#FF0D2F32</color>
+    <color name="ouver_ink_3">#FF133B3F</color>
+    <color name="ouver_teal">#FF41D9C3</color>
+    <color name="ouver_voice_b">#FF82D4FF</color>
+</resources>

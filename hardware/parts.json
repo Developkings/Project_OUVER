@@ -1,0 +1,24 @@
+{
+  "parts": [
+    { "name": "band_arc", "scad": "parts/band_arc.scad" },
+    { "name": "arm_right", "scad": "parts/arm_right.scad" },
+    { "name": "arm_left", "scad": "parts/arm_left.scad" },
+    { "name": "boom", "scad": "parts/boom.scad" },
+    { "name": "head_front", "scad": "parts/head_front.scad" },
+    { "name": "head_back", "scad": "parts/head_back.scad" }
+  ],
+  "batteries": [
+    { "name": "503035", "size": [5.2, 30.2, 36.2] },
+    { "name": "402030", "size": [4.2, 20.2, 30.2] },
+    { "name": "603450", "size": [6.2, 34.2, 50.2] }
+  ],
+  "assemblies": [
+    {
+      "name": "display",
+      "scad": "display_assembly.scad",
+      "batteryVar": "display_battery",
+      "bodies": ["arc", "arm_right", "arm_left", "boom", "head_front", "head_back", "xiao", "button", "battery", "oled"],
+      "inside": ["xiao", "button", "battery", "oled"]
+    }
+  ]
+}

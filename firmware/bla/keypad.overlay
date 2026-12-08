@@ -1,0 +1,26 @@
+/*
+ * Bla T9: 4x4 membrane keypad, 8 wires (docs/build/bla-wiring.md). Rows are inputs with the
+ * internal pull-up; columns are open-drain outputs, driven LOW to scan. No diodes are needed:
+ * keyscan.c rejects the ambiguous three-key scans.
+ *   Row 1 (1 2 3 A)  D2 / P0.28      Column 1 (1 4 7 *)  D7  / P1.12
+ *   Row 2 (4 5 6 B)  D3 / P0.29      Column 2 (2 5 8 0)  D8  / P1.13
+ *   Row 3 (7 8 9 C)  D4 / P0.04      Column 3 (3 6 9 #)  D9  / P1.14
+ *   Row 4 (* 0 # D)  D5 / P0.05      Column 4 (A B C D)  D10 / P1.15
+ */
+/ {
+	zephyr,user {
+		row-gpios = <&gpio0 28 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+			    <&gpio0 29 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+			    <&gpio0 4 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>,
+			    <&gpio0 5 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
+		col-gpios = <&gpio1 12 GPIO_ACTIVE_LOW>,
+			    <&gpio1 13 GPIO_ACTIVE_LOW>,
+			    <&gpio1 14 GPIO_ACTIVE_LOW>,
+			    <&gpio1 15 GPIO_ACTIVE_LOW>;
+	};
+};
+
+/* D4 and D5 are keypad rows here, not the I2C bus. */
+&i2c1 {
+	status = "disabled";
+};

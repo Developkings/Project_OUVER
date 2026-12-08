@@ -1,0 +1,2 @@
+# The firmware is built in WSL (Linux): shell scripts with CRLF line ends do not run there.
+* text=auto eol=lf

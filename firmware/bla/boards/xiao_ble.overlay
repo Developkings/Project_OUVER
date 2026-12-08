@@ -1,0 +1,38 @@
+/*
+ * Ouver Bla keyboard on the plain Seeed XIAO nRF52840 (board xiao_ble, not the Sense), pins shared
+ * by both keyboards (docs/build/bla-wiring.md). The keyboard's own pins are in keypad.overlay or
+ * cardkb.overlay.
+ *   D1 / P0.03  bond-reset button to GND, internal pull-up; hold 3 s (as on the display)
+ *   P0.14       battery divider enable: always LOW (HIGH can damage P0.31)
+ *   P0.31       battery voltage (AIN7)
+ */
+#include <zephyr/dt-bindings/adc/adc.h>
+#include <zephyr/dt-bindings/adc/nrf-saadc.h>
+
+/ {
+	zephyr,user {
+		io-channels = <&adc 7>;
+		battery-enable-gpios = <&gpio0 14 GPIO_ACTIVE_HIGH>;
+		bond-button-gpios = <&gpio0 3 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
+	};
+};
+
+/* No console or log output: the UART would keep the high-frequency clock running. */
+&uart0 {
+	status = "disabled";
+};
+
+&adc {
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	channel@7 {
+		reg = <7>;
+		zephyr,gain = "ADC_GAIN_1_6";
+		zephyr,reference = "ADC_REF_INTERNAL";
+		/* The divider is 1 MOhm over 510 kOhm, so the input needs a long acquisition time. */
+		zephyr,acquisition-time = <ADC_ACQ_TIME(ADC_ACQ_TIME_MICROSECONDS, 40)>;
+		zephyr,input-positive = <NRF_SAADC_AIN7>;
+		zephyr,resolution = <12>;
+	};
+};

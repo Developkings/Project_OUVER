@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose draws every screen; the window only needs the dark surface, so no white flash shows
+         before the first frame. Colours come from colors.xml, the resource side of the tokens. -->
+    <!-- AppCompat (M12d): MainActivity is an AppCompatActivity, so the app language applies on Android 8 to 12. -->
+    <style name="Theme.Ouver" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/ouver_ink_0</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

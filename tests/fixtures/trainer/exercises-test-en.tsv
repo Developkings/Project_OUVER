@@ -1,0 +1,11 @@
+# Test exercise set for the speech trainer (M09a). Test content, English only; never shipped.
+format	1
+language	en
+id	kind	consonant	vowel	scored	drawing	string
+da	syllable	d	a	yes	mouth_d	trainer_test_da
+ta	syllable	t	a	yes	mouth_t	trainer_test_ta
+sa	syllable	s	a	yes	mouth_s	trainer_test_sa
+tha	syllable	th	a	no	mouth_th	trainer_test_tha
+dog	word	d	-	yes	mouth_d	trainer_test_dog
+toe	word	t	o	yes	mouth_t	trainer_test_toe
+thin	word	th	-	no	mouth_th	trainer_test_thin

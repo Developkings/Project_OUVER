@@ -1,0 +1,2 @@
+# The hash list of the approved screenshots is checked with sha256sum -c, which fails on CRLF lines.
+screenshots/approved.sha256 text eol=lf

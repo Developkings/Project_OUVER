@@ -1,0 +1,8 @@
+/*
+ * For an SSD1306 module instead of the default SH1106:
+ *   west build -b xiao_ble/nrf52840/sense firmware/display -- -DEXTRA_DTC_OVERLAY_FILE=ssd1306.overlay
+ */
+&oled {
+	compatible = "solomon,ssd1306";
+	segment-offset = <0>;
+};

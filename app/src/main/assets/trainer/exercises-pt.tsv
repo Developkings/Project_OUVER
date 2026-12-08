@@ -1,0 +1,110 @@
+# European Portuguese exercise set (M09c). Order: docs/research.md section 10 and docs/handouts/milestone-09c.md
+# (approved by the user 2026-12-05). Vowels on their own first (the five calibrated vowels), then each
+# consonant with a, i and u, then two words per consonant in the same order.
+# Early: p b m t d n k g f v nh, then rr (ʁ); McLeod & Crowe 2018 for the early sounds, and
+# Lousada, Mendes, Valente & Hall 2012 (75% criterion) for the liquids: ʁ 3;0-3;5, l ʎ 3;6-3;11, ɾ 4;0-4;5.
+# Middle: s z sh zh l lh. Late: r (the tap ɾ), words only, because it never starts a word.
+# Not scored (research section 10): nh, lh, l, rr, r. A word is scored on its first sound only.
+# The stops use mouth_pt_* drawings: the English outlines with Portuguese voicing cues.
+# Each row names its drawing (res/drawable/<drawing>.xml) and its text (strings.xml, <string>;
+# syllables also <string>_hint). scripts/check-trainer-content.mjs checks that all of them exist.
+format	1
+language	pt
+id	kind	consonant	vowel	scored	drawing	string
+vowel_a	syllable	-	a	yes	mouth_vowel_a	trainer_ex_pt_vowel_a
+vowel_i	syllable	-	i	yes	mouth_vowel_i	trainer_ex_pt_vowel_i
+vowel_u	syllable	-	u	yes	mouth_vowel_u	trainer_ex_pt_vowel_u
+vowel_e	syllable	-	e	yes	mouth_vowel_e	trainer_ex_pt_vowel_e
+vowel_o	syllable	-	o	yes	mouth_vowel_o	trainer_ex_pt_vowel_o
+pa	syllable	p	a	yes	mouth_pt_p	trainer_ex_pt_pa
+pi	syllable	p	i	yes	mouth_pt_p	trainer_ex_pt_pi
+pu	syllable	p	u	yes	mouth_pt_p	trainer_ex_pt_pu
+ba	syllable	b	a	yes	mouth_pt_b	trainer_ex_pt_ba
+bi	syllable	b	i	yes	mouth_pt_b	trainer_ex_pt_bi
+bu	syllable	b	u	yes	mouth_pt_b	trainer_ex_pt_bu
+ma	syllable	m	a	yes	mouth_m	trainer_ex_pt_ma
+mi	syllable	m	i	yes	mouth_m	trainer_ex_pt_mi
+mu	syllable	m	u	yes	mouth_m	trainer_ex_pt_mu
+ta	syllable	t	a	yes	mouth_pt_t	trainer_ex_pt_ta
+ti	syllable	t	i	yes	mouth_pt_t	trainer_ex_pt_ti
+tu	syllable	t	u	yes	mouth_pt_t	trainer_ex_pt_tu
+da	syllable	d	a	yes	mouth_pt_d	trainer_ex_pt_da
+di	syllable	d	i	yes	mouth_pt_d	trainer_ex_pt_di
+du	syllable	d	u	yes	mouth_pt_d	trainer_ex_pt_du
+na	syllable	n	a	yes	mouth_n	trainer_ex_pt_na
+ni	syllable	n	i	yes	mouth_n	trainer_ex_pt_ni
+nu	syllable	n	u	yes	mouth_n	trainer_ex_pt_nu
+ka	syllable	k	a	yes	mouth_pt_k	trainer_ex_pt_ka
+ki	syllable	k	i	yes	mouth_pt_k	trainer_ex_pt_ki
+ku	syllable	k	u	yes	mouth_pt_k	trainer_ex_pt_ku
+ga	syllable	g	a	yes	mouth_pt_g	trainer_ex_pt_ga
+gi	syllable	g	i	yes	mouth_pt_g	trainer_ex_pt_gi
+gu	syllable	g	u	yes	mouth_pt_g	trainer_ex_pt_gu
+fa	syllable	f	a	yes	mouth_f	trainer_ex_pt_fa
+fi	syllable	f	i	yes	mouth_f	trainer_ex_pt_fi
+fu	syllable	f	u	yes	mouth_f	trainer_ex_pt_fu
+va	syllable	v	a	yes	mouth_v	trainer_ex_pt_va
+vi	syllable	v	i	yes	mouth_v	trainer_ex_pt_vi
+vu	syllable	v	u	yes	mouth_v	trainer_ex_pt_vu
+nha	syllable	nh	a	no	mouth_nh	trainer_ex_pt_nha
+nhi	syllable	nh	i	no	mouth_nh	trainer_ex_pt_nhi
+nhu	syllable	nh	u	no	mouth_nh	trainer_ex_pt_nhu
+rra	syllable	rr	a	no	mouth_rr	trainer_ex_pt_rra
+rri	syllable	rr	i	no	mouth_rr	trainer_ex_pt_rri
+rru	syllable	rr	u	no	mouth_rr	trainer_ex_pt_rru
+sa	syllable	s	a	yes	mouth_s	trainer_ex_pt_sa
+si	syllable	s	i	yes	mouth_s	trainer_ex_pt_si
+su	syllable	s	u	yes	mouth_s	trainer_ex_pt_su
+za	syllable	z	a	yes	mouth_z	trainer_ex_pt_za
+zi	syllable	z	i	yes	mouth_z	trainer_ex_pt_zi
+zu	syllable	z	u	yes	mouth_z	trainer_ex_pt_zu
+cha	syllable	sh	a	yes	mouth_sh	trainer_ex_pt_cha
+chi	syllable	sh	i	yes	mouth_sh	trainer_ex_pt_chi
+chu	syllable	sh	u	yes	mouth_sh	trainer_ex_pt_chu
+ja	syllable	zh	a	yes	mouth_zh	trainer_ex_pt_ja
+ji	syllable	zh	i	yes	mouth_zh	trainer_ex_pt_ji
+ju	syllable	zh	u	yes	mouth_zh	trainer_ex_pt_ju
+la	syllable	l	a	no	mouth_l	trainer_ex_pt_la
+li	syllable	l	i	no	mouth_l	trainer_ex_pt_li
+lu	syllable	l	u	no	mouth_l	trainer_ex_pt_lu
+lha	syllable	lh	a	no	mouth_lh	trainer_ex_pt_lha
+lhi	syllable	lh	i	no	mouth_lh	trainer_ex_pt_lhi
+lhu	syllable	lh	u	no	mouth_lh	trainer_ex_pt_lhu
+pato	word	p	-	yes	mouth_pt_p	trainer_ex_pt_pato
+pao	word	p	-	yes	mouth_pt_p	trainer_ex_pt_pao
+bola	word	b	-	yes	mouth_pt_b	trainer_ex_pt_bola
+bebe	word	b	-	yes	mouth_pt_b	trainer_ex_pt_bebe
+mao	word	m	-	yes	mouth_m	trainer_ex_pt_mao
+mesa	word	m	-	yes	mouth_m	trainer_ex_pt_mesa
+tia	word	t	-	yes	mouth_pt_t	trainer_ex_pt_tia
+tudo	word	t	-	yes	mouth_pt_t	trainer_ex_pt_tudo
+dedo	word	d	-	yes	mouth_pt_d	trainer_ex_pt_dedo
+dia	word	d	-	yes	mouth_pt_d	trainer_ex_pt_dia
+nariz	word	n	-	yes	mouth_n	trainer_ex_pt_nariz
+nove	word	n	-	yes	mouth_n	trainer_ex_pt_nove
+casa	word	k	-	yes	mouth_pt_k	trainer_ex_pt_casa
+copo	word	k	-	yes	mouth_pt_k	trainer_ex_pt_copo
+gato	word	g	-	yes	mouth_pt_g	trainer_ex_pt_gato
+gota	word	g	-	yes	mouth_pt_g	trainer_ex_pt_gota
+faca	word	f	-	yes	mouth_f	trainer_ex_pt_faca
+fogo	word	f	-	yes	mouth_f	trainer_ex_pt_fogo
+vaca	word	v	-	yes	mouth_v	trainer_ex_pt_vaca
+vela	word	v	-	yes	mouth_v	trainer_ex_pt_vela
+vinho	word	nh	-	no	mouth_nh	trainer_ex_pt_vinho
+banho	word	nh	-	no	mouth_nh	trainer_ex_pt_banho
+rato	word	rr	-	no	mouth_rr	trainer_ex_pt_rato
+rua	word	rr	-	no	mouth_rr	trainer_ex_pt_rua
+sapo	word	s	-	yes	mouth_s	trainer_ex_pt_sapo
+sino	word	s	-	yes	mouth_s	trainer_ex_pt_sino
+zero	word	z	-	yes	mouth_z	trainer_ex_pt_zero
+zebra	word	z	-	yes	mouth_z	trainer_ex_pt_zebra
+chave	word	sh	-	yes	mouth_sh	trainer_ex_pt_chave
+chuva	word	sh	-	yes	mouth_sh	trainer_ex_pt_chuva
+janela	word	zh	-	yes	mouth_zh	trainer_ex_pt_janela
+jogo	word	zh	-	yes	mouth_zh	trainer_ex_pt_jogo
+lua	word	l	-	no	mouth_l	trainer_ex_pt_lua
+lata	word	l	-	no	mouth_l	trainer_ex_pt_lata
+olho	word	lh	-	no	mouth_lh	trainer_ex_pt_olho
+filho	word	lh	-	no	mouth_lh	trainer_ex_pt_filho
+cara	word	r	-	no	mouth_tap	trainer_ex_pt_cara
+pera	word	r	-	no	mouth_tap	trainer_ex_pt_pera

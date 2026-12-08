@@ -1,0 +1,16 @@
+# Ouver Bla keyboard: which keyboard the firmware is built for. Set by keypad.conf or cardkb.conf,
+# which CMakeLists.txt picks from -DBLA_KEYBOARD.
+
+choice BLA_KEYBOARD
+	prompt "Bla keyboard"
+	default BLA_KEYPAD
+
+config BLA_KEYPAD
+	bool "4x4 matrix keypad (Bla T9)"
+
+config BLA_CARDKB
+	bool "M5Stack CardKB on I2C (Bla CardKB)"
+
+endchoice
+
+source "Kconfig.zephyr"

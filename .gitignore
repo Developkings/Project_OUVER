@@ -1,0 +1,57 @@
+# Build output
+.gradle/
+build/
+*/build/
+# docs/build holds build guides for the hardware, not build output
+!docs/build/
+.kotlin/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Builds are published as GitHub releases, never committed (SPEC.md 3.5). legacy/ keeps its old APKs.
+*.apk
+*.aab
+!legacy/**/*.apk
+production/
+
+# M13a candidate pixel-diff baseline (206 MB): local only until it is approved at the end of M13a.
+screenshots/candidate/
+
+# Signing keys and secrets never go into git
+*.jks
+*.keystore
+keystore.properties
+test-signing.properties
+
+# sherpa-onnx for the debug-only model bench (M09e item 4): fetched by scripts/get-sherpa-onnx.mjs,
+# never committed. The bench's model files live on the device only.
+app/debug-libs/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Written by tools/analyze in the folder it runs from
+/report.md
+
+# Tester and therapist documents are private (user, 2026-12-06): kept on disk and in the
+# BETA TESTERS folder on Google Drive, never in git.
+docs/testers/
+docs/terapeuta/
+screenshots/approved/
+
+# Planning and process files stay on disk only (user, 2026-12-08): the repository holds the
+# project itself. The spec, plan, handouts, mockups, research and review notes are never committed.
+/SPEC.md
+docs/plan.md
+docs/handouts/
+docs/mockups/
+docs/research.md
+docs/rules.md
+docs/ui-findings.md
+
+# The first version of Ouver stays on disk only (user, 2026-12-08); it is not uploaded.
+legacy/

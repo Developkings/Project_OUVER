@@ -1,0 +1,85 @@
+/*
+ * Ouver display on the Seeed XIAO nRF52840 Sense. Pins (approved 2026-12-06, docs/build/display-wiring.md):
+ *   D4 / P0.04  OLED SDA (the board's I2C)
+ *   D5 / P0.05  OLED SCL
+ *   D1 / P0.03  bond-reset button to GND, internal pull-up; hold 3 s
+ *   P0.14       battery divider enable: always LOW (HIGH can damage P0.31)
+ *   P0.31       battery voltage (AIN7)
+ */
+#include <zephyr/dt-bindings/adc/adc.h>
+#include <zephyr/dt-bindings/adc/nrf-saadc.h>
+#include <zephyr/dt-bindings/i2c/i2c.h>
+
+/ {
+	chosen {
+		zephyr,display = &oled;
+	};
+
+	aliases {
+		dmic0 = &pdm0;
+	};
+
+	zephyr,user {
+		io-channels = <&adc 7>;
+		battery-enable-gpios = <&gpio0 14 GPIO_ACTIVE_HIGH>;
+		bond-button-gpios = <&gpio0 3 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
+	};
+};
+
+/* The IMU stays unpowered: its supply is never switched on and its driver is not built. */
+/ {
+	lsm6ds3tr-c-en {
+		/delete-property/ regulator-boot-on;
+	};
+};
+
+&lsm6ds3tr_c {
+	status = "disabled";
+};
+
+&i2c0 {
+	status = "disabled";
+};
+
+/* No console or log output: the UART would keep the high-frequency clock running. */
+&uart0 {
+	status = "disabled";
+};
+
+&pdm0 {
+	status = "okay";
+};
+
+&i2c1 {
+	clock-frequency = <I2C_BITRATE_FAST>;
+
+	/* 1.3 inch 128x64 modules mostly use the SH1106; ssd1306.overlay switches to an SSD1306. */
+	oled: sh1106@3c {
+		compatible = "sinowealth,sh1106";
+		reg = <0x3c>;
+		width = <128>;
+		height = <64>;
+		segment-offset = <2>;
+		page-offset = <0>;
+		display-offset = <0>;
+		multiplex-ratio = <63>;
+		segment-remap;
+		com-invdir;
+		prechargep = <0x22>;
+	};
+};
+
+&adc {
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	channel@7 {
+		reg = <7>;
+		zephyr,gain = "ADC_GAIN_1_6";
+		zephyr,reference = "ADC_REF_INTERNAL";
+		/* The divider is 1 MOhm over 510 kOhm, so the input needs a long acquisition time. */
+		zephyr,acquisition-time = <ADC_ACQ_TIME(ADC_ACQ_TIME_MICROSECONDS, 40)>;
+		zephyr,input-positive = <NRF_SAADC_AIN7>;
+		zephyr,resolution = <12>;
+	};
+};

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug-only captions model bench (docs/plan.md, M09e item 4). A developer tool, never shipped and never translated. -->
+<resources>
+    <string name="bench_app_label" translatable="false">Ouver model bench</string>
+    <string name="bench_title" translatable="false">Captions model bench</string>
+    <string name="bench_model_folder" translatable="false">Nemotron files go in %1$s</string>
+    <string name="bench_load" translatable="false">Load models</string>
+    <string name="bench_clip" translatable="false">Test clip</string>
+    <string name="bench_takes" translatable="false">ma and na takes</string>
+    <string name="bench_live_start" translatable="false">Live mic</string>
+    <string name="bench_live_stop" translatable="false">Stop live</string>
+    <string name="bench_empty" translatable="false">No results yet. Load the models, then run a clip or the live microphone.</string>
+</resources>

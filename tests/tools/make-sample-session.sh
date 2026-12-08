@@ -1,0 +1,55 @@
+#!/usr/bin/env bash
+# Makes tests/fixtures/sample-session.zip from the raw fixture takes (tests/fixtures/README.md).
+#
+# Boots the test emulator, runs SampleSessionTest (Vosk on the emulator hears each take), pulls the
+# zip and shuts the emulator down, as one command for the heavy-job wrapper:
+#   node "<Shared knowledge>/scripts/run-exclusive.mjs" heavy -- bash tests/tools/make-sample-session.sh
+# Needs, built beforehand:
+#   powershell -File tests/tools/make-sample-takes.ps1 -Out app/build/fixture-raw
+#   ./gradlew :app:assembleDebug :app:assembleDebugAndroidTest
+# Uses AVD Medium_Phone on port 5580 only; never the TestEmulator (emulator-5560) or a real phone.
+set -u
+AVD=Medium_Phone
+PORT=5580
+SERIAL=emulator-$PORT
+SDK="${LOCALAPPDATA:-}/Android/Sdk"
+ADB="$SDK/platform-tools/adb"
+EMU="$SDK/emulator/emulator"
+export MSYS_NO_PATHCONV=1
+ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
+command -v cygpath >/dev/null && ROOT="$(cygpath -m "$ROOT")"
+APK="$ROOT/app/build/outputs/apk/debug/app-debug.apk"
+TEST_APK="$ROOT/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk"
+OUT="$ROOT/tests/fixtures/sample-session.zip"
+PKG=org.ouver.app
+a() { "$ADB" -s "$SERIAL" "$@"; }
+
+[ -f "$APK" ] && [ -f "$TEST_APK" ] || { echo "FAIL build the debug and test APKs first"; exit 1; }
+
+started=0
+if ! "$ADB" devices | grep -q "^$SERIAL"; then
+  "$EMU" -avd "$AVD" -port "$PORT" -no-window -no-audio -no-boot-anim -no-snapshot-save >/dev/null 2>&1 &
+  started=1
+fi
+stop() { [ "$started" = 1 ] && a emu kill >/dev/null 2>&1; }
+trap stop EXIT
+
+a wait-for-device
+for _ in $(seq 1 180); do
+  [ "$(a shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break
+  sleep 2
+done
+[ "$(a shell getprop sys.boot_completed | tr -d '\r')" = 1 ] || { echo "FAIL emulator did not boot"; exit 1; }
+
+a install -r "$APK" >/dev/null || { echo "FAIL install app"; exit 1; }
+a install -r "$TEST_APK" >/dev/null || { echo "FAIL install test APK"; exit 1; }
+# am instrument, not connectedAndroidTest: the latter uninstalls the app and the zip with it.
+result="$(a shell am instrument -w -e class $PKG.recording.SampleSessionTest $PKG.test/androidx.test.runner.AndroidJUnitRunner | tr -d '\r')"
+echo "$result" | tail -5
+echo "$result" | grep -q "^OK (1 test)" || { echo "FAIL SampleSessionTest"; exit 1; }
+
+tmp="$OUT.tmp"
+a exec-out run-as $PKG cat files/sample-session.zip > "$tmp" || { rm -f "$tmp"; echo "FAIL pull"; exit 1; }
+[ -s "$tmp" ] || { rm -f "$tmp"; echo "FAIL empty zip"; exit 1; }
+mv "$tmp" "$OUT"
+echo "OK wrote $OUT ($(wc -c < "$OUT") bytes)"

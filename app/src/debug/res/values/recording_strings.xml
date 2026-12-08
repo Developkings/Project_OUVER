@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug-only recording test (docs/plan.md, M03). A developer tool, never shipped and never translated. -->
+<resources>
+    <string name="rec_app_label" translatable="false">Ouver recording test</string>
+    <string name="rec_title" translatable="false">Recording test</string>
+    <string name="rec_debug" translatable="false">Debug</string>
+    <string name="rec_settings_detail" translatable="false">Debug builds only</string>    <string name="rec_back" translatable="false">Back</string>
+    <string name="rec_speaker" translatable="false">Speaker %1$02d</string>
+    <string name="rec_new_speaker" translatable="false">New speaker</string>
+    <string name="rec_session" translatable="false">Session %1$d</string>
+    <string name="rec_new_session" translatable="false">New session</string>
+    <string name="rec_language_en" translatable="false">English</string>
+    <string name="rec_language_pt" translatable="false">Portuguese</string>
+    <string name="rec_word_of" translatable="false">Word %1$d of %2$d</string>
+    <string name="rec_syllable_of" translatable="false">Syllable %1$d of %2$d</string>
+    <string name="rec_take_of" translatable="false">Take %1$d of %2$d</string>
+    <string name="rec_say_hint" translatable="false">Say it the way you usually do</string>
+    <string name="rec_done_title" translatable="false">Session complete</string>
+    <string name="rec_done_hint" translatable="false">Every prompt has five takes. Start a new session or export.</string>
+    <string name="rec_record" translatable="false">Record</string>
+    <string name="rec_stop" translatable="false">Stop</string>
+    <string name="rec_tap_hint" translatable="false">Tap to record, tap to stop</string>
+    <string name="rec_recording_hint" translatable="false">Recording… tap to stop</string>
+    <string name="rec_last_take" translatable="false">Last take</string>
+    <string name="rec_take_info" translatable="false">%1$s s · 16 kHz</string>
+    <string name="rec_take_info_wide" translatable="false">%1$s s · 16 kHz mono</string>
+    <string name="rec_no_take" translatable="false">Record a take to hear it back here.</string>
+    <string name="rec_play" translatable="false">Play the take</string>
+    <string name="rec_stop_play" translatable="false">Stop playing</string>
+    <string name="rec_redo" translatable="false">Redo</string>
+    <string name="rec_keep" translatable="false">Keep</string>
+    <string name="rec_export" translatable="false">Export as zip</string>
+    <string name="rec_export_size" translatable="false">· %1$s MB</string>
+    <string name="rec_share_title" translatable="false">Share recordings</string>
+    <string name="rec_prompts" translatable="false">Prompts</string>
+    <string name="rec_takes_progress" translatable="false">%1$d of %2$d takes</string>
+    <string name="rec_kind_word" translatable="false">Word</string>
+    <string name="rec_kind_syllable" translatable="false">Syllable</string>
+    <string name="rec_kind_now" translatable="false">%1$s · recording</string>
+    <string name="rec_waiting" translatable="false">%1$d takes waiting for the speech engine</string>
+    <string name="rec_dismiss" translatable="false">OK</string>
+    <string name="rec_notice_mic_denied" translatable="false">The microphone is not allowed. Allow it in the app settings to record.</string>
+    <string name="rec_notice_mic_failed" translatable="false">The microphone stopped. Try again.</string>
+    <string name="rec_notice_too_short" translatable="false">That take was too short. Try again.</string>
+    <string name="rec_notice_save_failed" translatable="false">The take could not be saved. It is still here: try Keep again.</string>
+    <string name="rec_notice_export_failed" translatable="false">The zip could not be written. Check the free space and try again.</string>
+    <string name="rec_notice_prompts_failed" translatable="false">The prompt list for this language is missing.</string>
+    <string name="rec_notice_list_kept" translatable="false">The take list was damaged. It was kept aside and a new one started.</string>
+    <string name="rec_notice_model_missing" translatable="false">Install this language\'s speech model in Ouver to fill in what it heard. Takes are kept meanwhile.</string>
+    <string name="rec_notice_engine_failed" translatable="false">The speech engine could not read a take. It will try again next time.</string>
+</resources>

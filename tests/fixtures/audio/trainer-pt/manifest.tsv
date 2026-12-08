@@ -1,0 +1,57 @@
+file	voice	role	target	text
+tugao-hiss-sa-medium.wav	tugao	hiss	s	sassá
+tugao-hiss-cha-medium.wav	tugao	hiss	sh	chachá
+tugao-hiss-si-medium.wav	tugao	hiss	s	sisi
+tugao-hiss-chi-medium.wav	tugao	hiss	sh	xixi
+tugao-hiss-su-medium.wav	tugao	hiss	s	susu
+tugao-hiss-chu-medium.wav	tugao	hiss	sh	chuchu
+tugao-hiss-sa-slow.wav	tugao	hiss	s	sassá
+tugao-hiss-cha-slow.wav	tugao	hiss	sh	chachá
+tugao-hiss-si-slow.wav	tugao	hiss	s	sisi
+tugao-hiss-chi-slow.wav	tugao	hiss	sh	xixi
+tugao-hiss-su-slow.wav	tugao	hiss	s	susu
+tugao-hiss-chu-slow.wav	tugao	hiss	sh	chuchu
+tugao-held-i-medium.wav	tugao	held	i	di
+tugao-held-e-medium.wav	tugao	held	e	pê
+tugao-held-a-medium.wav	tugao	held	a	vá
+tugao-held-o-medium.wav	tugao	held	o	pô
+tugao-held-u-medium.wav	tugao	held	u	du
+tugao-held-i-fast.wav	tugao	held	i	di
+tugao-held-e-fast.wav	tugao	held	e	pê
+tugao-held-a-fast.wav	tugao	held	a	vá
+tugao-held-o-fast.wav	tugao	held	o	pô
+tugao-held-u-fast.wav	tugao	held	u	du
+tugao-stop-pa-medium.wav	tugao	stop	p	pá
+tugao-stop-ba-medium.wav	tugao	stop	b	bá
+tugao-stop-ta-medium.wav	tugao	stop	t	tá
+tugao-stop-da-medium.wav	tugao	stop	d	dá
+tugao-stop-ka-medium.wav	tugao	stop	k	cá
+tugao-stop-ga-medium.wav	tugao	stop	g	gá
+tugao-s1-sa-slow.wav	tugao	s1	s	sá
+tugao-s1-si-slow.wav	tugao	s1	s	si
+tugao-s1-su-slow.wav	tugao	s1	s	su
+tugao-s1-ssa-slow.wav	tugao	s1	s	ssá
+tugao-s1-sssa-slow.wav	tugao	s1	s	sssá
+tugao-o-o-alone-slow.wav	tugao	o	o	ô
+tugao-o-avo-slow.wav	tugao	o	o	avô
+tugao-o-bolo-slow.wav	tugao	o	o	bolo
+tugao-o-ovo-slow.wav	tugao	o	o	ovo
+tugao-o-oh-alone-slow.wav	tugao	o	oh	ó
+tugao-o-avoh-slow.wav	tugao	o	oh	avó
+tugao-carrier-uma-ba-slow.wav	tugao	carrier	b	uma bá
+tugao-carrier-uma-da-slow.wav	tugao	carrier	d	uma dá
+tugao-carrier-uma-ga-slow.wav	tugao	carrier	g	uma gá
+tugao-s1-sa-slower.wav	tugao	s1	s	sá
+tugao-s1-si-slower.wav	tugao	s1	s	si
+tugao-s1-su-slower.wav	tugao	s1	s	su
+tugao-s1-ssa-slower.wav	tugao	s1	s	ssá
+tugao-s1-sssa-slower.wav	tugao	s1	s	sssá
+tugao-o-o-alone-slower.wav	tugao	o	o	ô
+tugao-o-avo-slower.wav	tugao	o	o	avô
+tugao-o-bolo-slower.wav	tugao	o	o	bolo
+tugao-o-ovo-slower.wav	tugao	o	o	ovo
+tugao-o-oh-alone-slower.wav	tugao	o	oh	ó
+tugao-o-avoh-slower.wav	tugao	o	oh	avó
+tugao-carrier-uma-ba-slower.wav	tugao	carrier	b	uma bá
+tugao-carrier-uma-da-slower.wav	tugao	carrier	d	uma dá
+tugao-carrier-uma-ga-slower.wav	tugao	carrier	g	uma gá

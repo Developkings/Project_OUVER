@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug-only component gallery. A developer tool, never shipped and never translated. -->
+<resources>
+    <string name="gallery_title" translatable="false">Component gallery</string>
+    <string name="gallery_reduced_motion" translatable="false">Reduced motion</string>
+    <string name="gallery_colours" translatable="false">Colours</string>
+    <string name="gallery_type" translatable="false">Type</string>
+    <string name="gallery_icons" translatable="false">Icons</string>
+    <string name="gallery_buttons" translatable="false">Buttons: enabled, with icon, disabled</string>
+    <string name="gallery_rounds" translatable="false">Round actions: enabled and disabled</string>
+    <string name="gallery_chips" translatable="false">Chips and toggles</string>
+    <string name="gallery_choices" translatable="false">Segments, choice grids, action row</string>
+    <string name="gallery_fields" translatable="false">Text fields and menu</string>
+    <string name="gallery_status" translatable="false">Banners, progress, status</string>
+    <string name="gallery_text" translatable="false">No-wrap and marked truncation</string>
+    <string name="gallery_conversation" translatable="false">Conversation lines</string>
+    <string name="gallery_navigation" translatable="false">Navigation: pill, rail, compact rail, back</string>
+    <string name="gallery_splash" translatable="false">Splash</string>
+    <string name="gallery_replay_splash" translatable="false">Play splash</string>
+    <string name="gallery_button" translatable="false">Action</string>
+    <string name="gallery_icon_button" translatable="false">Settings</string>
+    <string name="gallery_chip" translatable="false">Option</string>
+    <string name="gallery_trailing" translatable="false">Deutsch</string>
+    <string name="gallery_toggle" translatable="false">Example switch</string>
+    <string name="gallery_placeholder" translatable="false">Type here</string>
+    <string name="gallery_banner" translatable="false">A message for the user, with enough words to wrap onto a second line.</string>
+    <string name="gallery_sample" translatable="false">Five works. I\'ll bring the tickets.</string>
+    <string name="gallery_speaker" translatable="false">Ana</string>
+    <string name="gallery_frame" translatable="false">Screen content</string>
+    <string name="gallery_long" translatable="false">Donaudampfschifffahrtsgesellschaftskapitän spricht über die Abfahrtszeiten und die Fahrkarten für morgen früh am Hauptbahnhof.</string>
+</resources>

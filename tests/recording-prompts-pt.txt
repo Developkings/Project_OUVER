@@ -1,0 +1,34 @@
+# Recording test prompts, European Portuguese (SPEC.md §4): 20 words and 10 syllables, 5 takes each.
+# Words mix everyday needs and contrasts the trainer cares about (s against ch, voiced against voiceless).
+# Syllables are consonant plus "a", as in Ling's approach (docs/research.md §10).
+# Format: "word: …" or "syllable: …", one per line.
+word: água
+word: peixe
+word: sete
+word: sapato
+word: mamã
+word: obrigado
+word: olá
+word: sim
+word: não
+word: ajuda
+word: porta
+word: telefone
+word: café
+word: autocarro
+word: desculpa
+word: por favor
+word: cão
+word: zero
+word: chá
+word: adeus
+syllable: ba
+syllable: pa
+syllable: sa
+syllable: cha
+syllable: ca
+syllable: ga
+syllable: ma
+syllable: na
+syllable: ta
+syllable: da

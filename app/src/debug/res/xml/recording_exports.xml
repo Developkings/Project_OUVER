@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug only: the recording test shares its export zip from the cache, and nothing else. -->
+<paths>
+    <cache-path name="exports" path="exports/" />
+</paths>

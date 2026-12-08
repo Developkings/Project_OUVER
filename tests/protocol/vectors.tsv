@@ -1,0 +1,27 @@
+# Shared test vectors of the Ouver device protocol, version 1 (docs/protocol.md).
+# The app's tests (core ProtocolVectorsTest) and the firmware's tests (M05, M07b) must pass every line.
+# Columns, tab-separated: name, packet size, packets (hex; several packets are separated by one space), expected result, meaning.
+# "ok" lines must decode to the meaning and encode back to exactly these packets.
+# "refused:REASON" lines must be refused with that reason (section 6.5), without a crash.
+page_simple	244	0101008000000048656c6c6f0a	ok	PAGE caption, no label, lines ["Hello"]
+page_accented	244	01010580000103416e614f6cc3a1204a6fc3a36f0a636166c3a90a	ok	PAGE caption, more pages follow, label "Ana", lines ["Olá João", "café"]
+page_notification	244	010107800100044d61696c	ok	PAGE notification, label "Mail", no lines
+page_fragmented	20	010103000000006162636465666768696a6b6c6d 010103816e6f707172737475767778797a0a	ok	PAGE caption, no label, lines ["abcdefghijklmnopqrstuvwxyz"], in two packets
+clear	244	01020180	ok	CLEAR
+mode_detect	244	010302800101	ok	MODE mic detect, keep the display on
+speech_started	244	0181098001	ok	SPEECH started
+key_t9	244	01820a80003501	ok	KEY T9, code "5", pressed
+key_cardkb	244	01820b8001b402	ok	KEY CardKB, code 0xB4, held
+refused	244	01830c80010501	ok	REFUSED type 0x01, id 5, wrong version
+audio	244	01900080020101feff0a03002143	ok	AUDIO sequence 258, predictor -2, step index 10, 3 samples after the first, codes 21 43
+info	244	01a00080010102031504800040000b	ok	INFO display, firmware 1.2.3, 21 columns, 4 rows, 128x64 px, features display+microphone+audio stream
+wrong_version	244	02010080000000	refused:WRONG_VERSION	a packet of protocol version 2
+unknown_type	244	017f0080	refused:UNKNOWN_TYPE	type 0x7F does not exist
+cut_accent	244	01010080000000636166c30a	refused:BAD_PAYLOAD	"caf" and half of "é": invalid UTF-8
+no_final_newline	244	010100800000006162	refused:BAD_PAYLOAD	the last line has no newline
+label_past_end	244	0101008000002141	refused:BAD_PAYLOAD	label length 33, longer than allowed and than the packet
+short_key	244	018200800035	refused:BAD_PAYLOAD	KEY with two of its three bytes
+mic_out_of_range	244	010300800300	refused:BAD_PAYLOAD	MODE mic 3 does not exist
+fragment_gap	244	0101040000000061 01010482620a	refused:DAMAGED	fragment 0 then fragment 2 of message 4
+audio_bad_step	244	019000800000010000590000	refused:BAD_PAYLOAD	AUDIO step index 89
+short_header	244	0101	refused:DAMAGED	a packet shorter than its header

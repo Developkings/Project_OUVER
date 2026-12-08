@@ -1,0 +1,19 @@
+/*
+ * Bla CardKB: M5Stack CardKB on the board's I2C at 0x5F (docs/build/bla-wiring.md).
+ *   D4 / P0.04  SDA (Grove yellow)       D5 / P0.05  SCL (Grove white)
+ *   D2 / P0.28  supply switch: drives the gate of a P-channel MOSFET between 3V3 and the
+ *               CardKB's VCC (Grove red). LOW = on; a 100 kOhm gate pull-up keeps it off at reset.
+ * The CardKB has its own I2C pull-ups, so they are powered only while the keyboard is.
+ */
+#include <zephyr/dt-bindings/i2c/i2c.h>
+
+/ {
+	zephyr,user {
+		cardkb-power-gpios = <&gpio0 28 GPIO_ACTIVE_LOW>;
+	};
+};
+
+&i2c1 {
+	status = "okay";
+	clock-frequency = <I2C_BITRATE_STANDARD>;
+};

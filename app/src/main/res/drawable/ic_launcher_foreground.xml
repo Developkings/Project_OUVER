@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Launcher icon foreground (approved version 3, docs/mockups/icon/): the head-O as a speech bubble,
+     its tail the chin, with two sound arcs. Drawn inside the 66 dp safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M30,43A13,13 0,0 1,43 30H47A13,13 0,0 1,60 43V56A10,10 0,0 1,50 66H41L30,77Z"
+        android:fillColor="@color/ouver_ink_3"
+        android:strokeColor="@color/ouver_teal"
+        android:strokeWidth="6.5"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M69.46,40.61A12,12 0,0 1,69.46 55.39"
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@color/ouver_teal"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M76.55,35.07A21,21 0,0 1,76.55 60.93"
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="@color/ouver_voice_b"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round" />
+</vector>

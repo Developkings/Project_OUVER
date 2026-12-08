@@ -1,0 +1,34 @@
+# Recording test prompts, English (SPEC.md §4): 20 words and 10 syllables, 5 takes each.
+# Words mix everyday needs, names of sounds and contrasts the trainer cares about (s against sh,
+# voiced against voiceless). Syllables are consonant plus "a", as in Ling's approach (docs/research.md §10).
+# Format: "word: …" or "syllable: …", one per line.
+word: fish
+word: seven
+word: water
+word: shoe
+word: mama
+word: thank you
+word: hello
+word: yes
+word: no
+word: help
+word: door
+word: phone
+word: coffee
+word: bus
+word: sorry
+word: please
+word: dog
+word: zero
+word: tea
+word: goodbye
+syllable: ba
+syllable: pa
+syllable: sa
+syllable: sha
+syllable: ka
+syllable: ga
+syllable: ma
+syllable: na
+syllable: ta
+syllable: da
