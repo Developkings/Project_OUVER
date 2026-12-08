@@ -81,7 +81,7 @@ Ouver started in 2021. The current version replaces the first app and the ESP32 
 | Display firmware (Zephyr): Bluetooth link, text with accented letters, low-power idle, battery level, speech detection, audio from the board microphone | Built, **tested in simulation only** (`native_sim`); the boards have not arrived yet |
 | Bla keyboard firmware (Zephyr): 4×4 T9 keypad and M5Stack CardKB builds | Built, **tested in simulation only** |
 | Pairing a Bla keyboard from the app | Planned |
-| 3D-printed neck holder and keyboard housings (OpenSCAD) | In progress |
+| 3D-printed neck holder and keyboard housings (OpenSCAD) | First models for testing; a more practical and attractive design is planned |
 | Testing on real boards: pairing, power use, microphone, fit of the printed parts | Planned, waiting for the boards |
 | Tuning the sound dictionary and trainer with recordings from deaf speakers | Planned, waiting for the recordings |
 | Release: build guide, user guide, signed APK on GitHub Releases | Planned; there is no release yet |
@@ -92,7 +92,7 @@ We want people to help develop Ouver. You do not need to know the whole project;
 
 - **Android (Kotlin and Jetpack Compose).** The app in `app/`, and the pure-Kotlin logic in `core/` (text, protocol, signal maths, matching, predictive text), which is tested on the JVM.
 - **Zephyr firmware.** The display and keyboard firmware in `firmware/`, for the Seeed XIAO nRF52840 boards: power use, Bluetooth Low Energy, the PDM microphone and the OLED.
-- **3D-printed parts (OpenSCAD).** Parametric sources in `hardware/scad/` for the neck holder and the keyboard housings, exported to `hardware/stl/`. Printing and test-fitting them is very welcome.
+- **3D-printed parts (OpenSCAD).** Parametric sources in `hardware/scad/` for the neck holder and the keyboard housings, exported to `hardware/stl/`. These are first models for testing the hardware, and we want to design a more practical and attractive holder and housings. Design ideas, printing and test-fitting are very welcome.
 - **Speech models and testing with deaf speakers.** The recogniser, the sound dictionary and the trainer still have to be tuned on real deaf speech. Recordings, testing sessions and speech-technology experience all help.
 - **Translations.** The app's screens are in six languages; native speakers can review them and add the strings of new features.
 - **Hardware testing.** Building a display or a keyboard, measuring current and battery life, and reporting what works.
@@ -136,7 +136,7 @@ Wiring and flashing are described in [`docs/build/display-wiring.md`](docs/build
 
 ### 3D-printed parts
 
-The OpenSCAD sources are in `hardware/scad/`, with the shared sizes in `hardware/scad/params.scad`, and the exported parts in `hardware/stl/`. This work is in progress; the print settings and a full build guide will follow.
+The OpenSCAD sources are in `hardware/scad/`, with the shared sizes in `hardware/scad/params.scad`, and the exported parts in `hardware/stl/`. These are first models, made to test the boards, display and battery. They are not the final design: we want to create a more practical and attractive design in the future. The print settings and a full build guide will follow.
 
 ## Repository layout
 
